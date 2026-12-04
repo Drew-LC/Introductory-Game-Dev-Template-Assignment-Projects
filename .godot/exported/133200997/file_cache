@@ -1,0 +1,27 @@
+res://Main/main.tscn::82108cb97f3ecf07c95ee8b174169933::1796370992::res://.godot/exported/133200997/export-cdd813ab38d3bd8e260b860aae2a8731-main.scn
+res://Mini-Project 1/scenes/coin.tscn::c020b17d73532910d071b9c3563779cc::1793908190::res://.godot/exported/133200997/export-bb770d6a134396f00e931f5ad2ff26c7-coin.scn
+res://Mini-Project 1/scenes/enemy.tscn::eaaa9f1a13375d339e73d9b99d2cbed7::1793908190::res://.godot/exported/133200997/export-5119c13d858e5abe66d28593ecc0f2ef-enemy.scn
+res://Mini-Project 1/scenes/player.tscn::68c35e3ac3256337c29301a24e7c4196::1793908190::res://.godot/exported/133200997/export-12d861907e060ef4a23b7c15399c7453-player.scn
+res://Mini-Project 1/scenes/world.tscn::31b999f9b5dd7995e8619b3e4d976111::1793910284::res://.godot/exported/133200997/export-1cecb5fa1667e13cf8185384cb27802f-world.scn
+res://Mini-Project 2/scenes/enemy.tscn::99dc883f20f8b38b3702ad266b105569::1796367942::res://.godot/exported/133200997/export-0541a834e485c45319d9a5f6d704b272-enemy.scn
+res://Mini-Project 2/scenes/kill_zone.tscn::9923c592d911117630b068c15c4fbab3::1791249392::res://.godot/exported/133200997/export-c5bcbbc14596df306c16df07e94e65a0-kill_zone.scn
+res://Mini-Project 2/scenes/platform.tscn::da23d5f94309e30abe03dc2c4f513360::1796369016::res://.godot/exported/133200997/export-eb80201e0ae0f1ffb81c8a591aa1389a-platform.scn
+res://Mini-Project 2/scenes/platform_rotate.tscn::e02d987d82bc0efe904c0799cddb84e4::1796368002::res://.godot/exported/133200997/export-66b2163be3ccdb49b532ebbdd08d8842-platform_rotate.scn
+res://Mini-Project 2/scenes/player.tscn::c9622ee06f8f5a5ab734aecfe1ba7b92::1791307364::res://.godot/exported/133200997/export-fe3205b132303f0001403dd6cb84b720-player.scn
+res://Mini-Project 2/scenes/world.tscn::1109900382716d87ae63a8bac9d91dc9::1796367949::res://.godot/exported/133200997/export-201788514c46fd83a9b1567fc44d644f-world.scn
+res://Mini-Project 3/scenes/audio_manager.tscn::8ca7292c383685700a24256531cc40d9::1796368907::res://.godot/exported/133200997/export-6dc4121acc881c8edefce9e8e52a3f26-audio_manager.scn
+res://Mini-Project 3/scenes/comment.tscn::c07d6a1c42f53e74614c873838844e86::1792637205::res://.godot/exported/133200997/export-5018cb5d0bfe826649ca797a1461d4fb-comment.scn
+res://Mini-Project 3/scenes/gameplay_back_view.tscn::0a10204fa3fbef80064711156a6cb8a3::1793693246::res://.godot/exported/133200997/export-628da0b8c2300f60f8c86e51a3370c47-gameplay_back_view.scn
+res://Mini-Project 3/scenes/gameplay_front_view.tscn::e6a0a72a9172c890792f437cc7b90e9b::1795056389::res://.godot/exported/133200997/export-e86c55b5df2bad4004e7cc86c19ec9fc-gameplay_front_view.scn
+res://Mini-Project 3/scenes/gameplay_left_view.tscn::6c9072421a3be72823fdf72a10511b19::1792637001::res://.godot/exported/133200997/export-92dbcb95da6325368c79c4f048b83e55-gameplay_left_view.scn
+res://Mini-Project 3/scenes/gameplay_right_view.tscn::95b478fbb4b1036957616f2879ebb332::1796368834::res://.godot/exported/133200997/export-73c46e20a42070b23a4851ddd7fc0795-gameplay_right_view.scn
+res://Mini-Project 3/scenes/hud.tscn::c5e08f59c882ac70b1e66ba91a062fc5::1795069715::res://.godot/exported/133200997/export-806f8ddf4cee7a58b9f851337749d9ca-hud.scn
+res://Mini-Project 3/scenes/item.tscn::dfa782533c39384530bee6dc4c44d0c0::1792637409::res://.godot/exported/133200997/export-8bcc158e20b8a87f9261e45d8a65aea4-item.scn
+res://Mini-Project 3/scenes/menu.tscn::550121543347853bc338b6870af9edf7::1796368836::res://.godot/exported/133200997/export-b45eb110ac567e348f3793148b984a74-menu.scn
+res://Mini-Project 3/scenes/nav_arrow_left.tscn::f0a2d4c952d0304e42459b2a6a940f62::1791939981::res://.godot/exported/133200997/export-1095c761834a205faef0c715797fd3b5-nav_arrow_left.scn
+res://Mini-Project 3/scenes/nav_arrow_right.tscn::48afc3023d6fe1dc1a06645a9fccfbe4::1791939980::res://.godot/exported/133200997/export-84952285cce1e57968e339ae762c6c2a-nav_arrow_right.scn
+res://Mini-Project 3/scenes/player.tscn::2892e15b7471e13740d207d5d5a99de4::1791902058::res://.godot/exported/133200997/export-7fc1df71a77fd13a39ead1b9ff50d116-player.scn
+res://Mini-Project 3/scenes/popup.tscn::c3a5fd0f11482525a1f7e0105f9026b1::1795056008::res://.godot/exported/133200997/export-a0d74435898d384c9bd8750b7f0e5ccf-popup.scn
+res://Mini-Project 3/themes/moderna.tres::f0e5064c17245993e07ce5d526bcd603::1796368693::res://.godot/exported/133200997/export-104154796a854a1cc1db4271eb47f975-moderna.res
+res://Mini-Project 3/default_bus_layout.tres::326f5059d5824191c8f2dc83ceb95d62::1793907468::res://.godot/exported/133200997/export-758c6891894e2e0d9a45044bc50e8295-default_bus_layout.res
+res://default_bus_layout.tres::c12f9dc4f215a20e523e5721f7893b47::1796368900::res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
