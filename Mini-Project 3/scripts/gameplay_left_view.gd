@@ -8,7 +8,7 @@ extends Control
 
 @export var comment_bar: ColorRect
 @onready var left_scene = "uid://brr0h8gm2cckt"
-@onready var right_scene = "uid://cq0bokrx80qx7"
+@onready var right_scene = "uid://cgf04uiltipup"
 
 # Navigation.
 
