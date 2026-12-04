@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://bveogyep3fge7"]
+
+[ext_resource type="Script" uid="uid://bibfk2dw1kryh" path="res://Mini-Project 2/scripts/enemy.gd" id="1_4ra3w"]
+[ext_resource type="Texture2D" uid="uid://bnwb01n3dredw" path="res://Mini-Project 2/assets/enemy/IDEA419_EnemyShape.png" id="1_7p1mj"]
+[ext_resource type="PackedScene" uid="uid://dnylk1306o21d" path="res://Mini-Project 2/scenes/kill_zone.tscn" id="2_md0e3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4w8v"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(200, 200, 200, 200)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_md0e3"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(0, 0, 200, 200)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ra3w"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(200, 0, 200, 200)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5uy6h"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(0, 200, 200, 200)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t0tdj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4w8v")
+}],
+"loop": 1,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ra3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5uy6h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ra3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ra3w"]
+size = Vector2(142, 142)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5f7l"]
+size = Vector2(142, 142)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_4hvve"]
+polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=397266306]
+script = ExtResource("1_4ra3w")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=697748031]
+scale = Vector2(0.37325808, 0.37325808)
+sprite_frames = SubResource("SpriteFrames_t0tdj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=966220060]
+scale = Vector2(0.43644807, 0.43644807)
+shape = SubResource("RectangleShape2D_4ra3w")
+
+[node name="KillZone" parent="." unique_id=887505840 instance=ExtResource("2_md0e3")]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=1524533479]
+scale = Vector2(0.43644807, 0.43644807)
+shape = SubResource("RectangleShape2D_u5f7l")
+
+[node name="RayCast2DLeft" type="RayCast2D" parent="." unique_id=1658184653]
+target_position = Vector2(-40, 0)
+
+[node name="RayCast2DRight" type="RayCast2D" parent="." unique_id=493716055]
+target_position = Vector2(40, 0)
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="." unique_id=1604379071]
+occluder = SubResource("OccluderPolygon2D_4hvve")

@@ -1,0 +1,54 @@
+[gd_resource type="Theme" format=3 uid="uid://becf152d37dkl"]
+
+[ext_resource type="FontFile" uid="uid://6nnj8w1ravaw" path="res://Mini-Project 3/fonts/BebasNeue-Regular.ttf" id="1_a3twg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a3twg"]
+bg_color = Color(0.9872102, 0.6230474, 0.5562947, 1)
+border_color = Color(0.99776286, 0.71769065, 0.7417312, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+expand_margin_left = 15.0
+expand_margin_top = 5.0
+expand_margin_right = 15.0
+expand_margin_bottom = 5.0
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_suwjk"]
+bg_color = Color(0.45665127, 0.102584966, 0.055542067, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.99776286, 0.71769065, 0.7417312, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+expand_margin_left = 15.0
+expand_margin_top = 5.0
+expand_margin_right = 15.0
+expand_margin_bottom = 5.0
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13bye"]
+bg_color = Color(0.3035177, 0.45945477, 0.6759611, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.43696126, 0.8696541, 0.9993945, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+expand_margin_left = 15.0
+expand_margin_top = 5.0
+expand_margin_right = 15.0
+expand_margin_bottom = 5.0
+
+[resource]
+Button/font_sizes/font_size = 75
+Button/fonts/font = ExtResource("1_a3twg")
+Button/styles/hover = SubResource("StyleBoxFlat_a3twg")
+Button/styles/normal = SubResource("StyleBoxFlat_suwjk")
+Button/styles/pressed = SubResource("StyleBoxFlat_13bye")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://flpsrr75503v"]
+
+[ext_resource type="Texture2D" uid="uid://s573vonkifwp" path="res://assets/navigation/arrow_normal.png" id="1_l25pu"]
+[ext_resource type="Texture2D" uid="uid://dht8smecqnkub" path="res://assets/navigation/arrow_pressed.png" id="2_i5f4q"]
+[ext_resource type="Texture2D" uid="uid://dc4oqno1w0kj8" path="res://assets/navigation/arrow_hover.png" id="3_83ckj"]
+
+[node name="LeftArrow" type="TextureButton" unique_id=1520613563]
+custom_minimum_size = Vector2(100, 100)
+offset_right = 100.0
+offset_bottom = 100.0
+mouse_filter = 1
+texture_normal = ExtResource("1_l25pu")
+texture_pressed = ExtResource("2_i5f4q")
+texture_hover = ExtResource("3_83ckj")
+ignore_texture_size = true
+stretch_mode = 0

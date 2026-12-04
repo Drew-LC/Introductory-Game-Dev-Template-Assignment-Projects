@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c0y3qnwdx88sm"]
+
+[ext_resource type="FontFile" uid="uid://cctaqgpdjupt" path="res://fonts/RobotoCondensed-VariableFont_wght.ttf" id="1_3dxur"]
+[ext_resource type="Script" uid="uid://doib388q5avbm" path="res://scripts/comment.gd" id="1_uhopc"]
+
+[node name="Comment" type="ColorRect" unique_id=100854290]
+z_index = 1
+custom_minimum_size = Vector2(0, 75)
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = -75.0
+grow_horizontal = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_uhopc")
+
+[node name="Label" type="Label" parent="." unique_id=337519187]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_3dxur")
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1

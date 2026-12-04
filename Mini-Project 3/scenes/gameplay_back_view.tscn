@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://brr0h8gm2cckt"]
+
+[ext_resource type="Script" uid="uid://btjc8ukt8m5db" path="res://scripts/gameplay_back_view.gd" id="1_k2jd3"]
+[ext_resource type="Texture2D" uid="uid://gmyyh4h4o4ho" path="res://assets/bgs/bg_right.png" id="1_uxrb3"]
+[ext_resource type="Texture2D" uid="uid://cy5cjdyu3uhye" path="res://assets/props/portrait_left.png" id="2_k2jd3"]
+[ext_resource type="Texture2D" uid="uid://co1ehi8hhsiow" path="res://assets/props/portrait_back.png" id="3_t3xm5"]
+[ext_resource type="PackedScene" uid="uid://c8nxbwodl6anx" path="res://scenes/item.tscn" id="4_rdtl4"]
+[ext_resource type="Texture2D" uid="uid://cpag2oxtqexdt" path="res://assets/items/key_green.png" id="5_oi6fh"]
+[ext_resource type="Texture2D" uid="uid://dihdvhlq60c43" path="res://assets/props/safe_closed.png" id="6_bf8uc"]
+[ext_resource type="Texture2D" uid="uid://df0nxt26jyh5m" path="res://assets/props/safe_opened.png" id="7_0mgkn"]
+[ext_resource type="Texture2D" uid="uid://1y3taeogvav8" path="res://assets/props/knob_red.png" id="8_ls068"]
+[ext_resource type="Texture2D" uid="uid://c8fngikum5t2c" path="res://assets/props/portrait_right.png" id="9_gcxao"]
+[ext_resource type="Texture2D" uid="uid://byhc7ib11pb6w" path="res://assets/items/key_blue.png" id="10_d6y20"]
+[ext_resource type="PackedScene" uid="uid://flpsrr75503v" path="res://scenes/nav_arrow_left.tscn" id="12_bf8uc"]
+[ext_resource type="PackedScene" uid="uid://bkwixflff4hq7" path="res://scenes/nav_arrow_right.tscn" id="13_0mgkn"]
+[ext_resource type="PackedScene" uid="uid://dx36m0igbvvd8" path="res://scenes/hud.tscn" id="14_ls068"]
+[ext_resource type="PackedScene" uid="uid://c0y3qnwdx88sm" path="res://scenes/comment.tscn" id="15_gcxao"]
+
+[node name="BackView" type="Control" unique_id=1584459205 node_paths=PackedStringArray("safe_knob", "left_portrait", "right_portrait", "green_key", "blue_key", "safe", "comment_bar")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_k2jd3")
+safe_knob = NodePath("Props/Safe/SafeKnob")
+left_portrait = NodePath("Props/LeftPortrait")
+right_portrait = NodePath("Props/RightPortrait")
+green_key = NodePath("Props/GreenKey")
+blue_key = NodePath("Props/BlueKey")
+safe = NodePath("Props/Safe")
+comment_bar = NodePath("Comment")
+
+[node name="Props" type="Control" parent="." unique_id=122892936]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="TextureRect" parent="Props" unique_id=929057512]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_uxrb3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="LeftPortrait" type="TextureButton" parent="Props" unique_id=416168867]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -349.0
+offset_top = -258.0
+offset_right = -152.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+toggle_mode = true
+texture_normal = ExtResource("2_k2jd3")
+texture_pressed = ExtResource("3_t3xm5")
+stretch_mode = 3
+
+[node name="GreenKey" parent="Props" unique_id=1952711275 instance=ExtResource("4_rdtl4")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -283.0
+offset_top = -23.0
+offset_right = -105.0
+offset_bottom = 54.0
+rotation = -1.5707964
+scale = Vector2(0.7281523, 0.7281523)
+texture_normal = ExtResource("5_oi6fh")
+ignore_texture_size = false
+item_name = "green_key"
+item_icon = ExtResource("5_oi6fh")
+item_type = 0
+
+[node name="Safe" type="TextureButton" parent="Props" unique_id=1904643506]
+layout_mode = 0
+offset_left = 696.0
+offset_top = 181.0
+offset_right = 861.0
+offset_bottom = 340.0
+texture_normal = ExtResource("6_bf8uc")
+texture_disabled = ExtResource("7_0mgkn")
+
+[node name="SafeKnob" type="TextureButton" parent="Props/Safe" unique_id=1430467123]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -43.5
+offset_top = -39.5
+offset_right = 34.5
+offset_bottom = 38.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(37.5, 38)
+texture_normal = ExtResource("8_ls068")
+
+[node name="RightPortrait" type="TextureButton" parent="Props" unique_id=971988304]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 111.0
+offset_top = -258.0
+offset_right = 308.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(95, 10)
+mouse_filter = 1
+texture_normal = ExtResource("9_gcxao")
+stretch_mode = 3
+
+[node name="BlueKey" parent="Props" unique_id=653532023 instance=ExtResource("4_rdtl4")]
+visible = false
+layout_mode = 1
+offset_left = 705.0
+offset_top = 226.00002
+offset_right = 665.0
+offset_bottom = 186.0
+scale = Vector2(0.11370823, 0.11370823)
+texture_normal = ExtResource("10_d6y20")
+item_name = "blue_key"
+item_icon = ExtResource("10_d6y20")
+item_type = 0
+
+[node name="LeftArrow" parent="." unique_id=1520613563 instance=ExtResource("12_bf8uc")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 16.0
+offset_top = -50.0
+offset_right = 116.0
+offset_bottom = 50.0
+grow_vertical = 2
+
+[node name="RightArrow" parent="." unique_id=2074320795 instance=ExtResource("13_0mgkn")]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -50.0
+offset_right = -16.0
+offset_bottom = 50.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="HUD" parent="." unique_id=157010752 instance=ExtResource("14_ls068")]
+layout_mode = 1
+
+[node name="Comment" parent="." unique_id=100854290 instance=ExtResource("15_gcxao")]
+layout_mode = 1
+
+[connection signal="toggled" from="Props/LeftPortrait" to="." method="_on_left_portrait_toggled"]
+[connection signal="pressed" from="Props/Safe/SafeKnob" to="." method="_on_safe_knob_pressed"]
+[connection signal="pressed" from="Props/RightPortrait" to="." method="_on_right_portrait_pressed"]
+[connection signal="pressed" from="LeftArrow" to="." method="_on_left_arrow_pressed"]
+[connection signal="pressed" from="RightArrow" to="." method="_on_right_arrow_pressed"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dpesp6eia87ok"
+path="res://.godot/imported/inserting_key_4 by Dragon20C.ogg-ac2cb1b7e8d6496ae45f595483ff86fe.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mini-Project 3/assets/audio/sfx/inserting_key_4 by Dragon20C.ogg"
+dest_files=["res://.godot/imported/inserting_key_4 by Dragon20C.ogg-ac2cb1b7e8d6496ae45f595483ff86fe.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

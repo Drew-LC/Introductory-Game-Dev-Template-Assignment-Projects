@@ -1,0 +1,195 @@
+[gd_scene format=3 uid="uid://ceqdvefsl83vv"]
+
+[ext_resource type="Script" uid="uid://bv4dnj17oib23" path="res://Mini-Project 3/scripts/menu.gd" id="1_con2f"]
+[ext_resource type="Theme" uid="uid://becf152d37dkl" path="res://Mini-Project 3/themes/moderna.tres" id="1_vjb58"]
+[ext_resource type="Texture2D" uid="uid://ya48iisso7v3" path="res://Mini-Project 3/assets/bgs/bg_front.png" id="2_mhnvy"]
+[ext_resource type="Texture2D" uid="uid://dteuwh3n3w8mf" path="res://Mini-Project 3/assets/misc/escape_room_logo.png" id="3_con2f"]
+[ext_resource type="PackedScene" uid="uid://c8sqs637t7lq6" path="res://Mini-Project 3/scenes/popup.tscn" id="5_4ytvr"]
+[ext_resource type="FontFile" uid="uid://cctaqgpdjupt" path="res://Mini-Project 3/fonts/RobotoCondensed-VariableFont_wght.ttf" id="6_g3eks"]
+
+[node name="Menu" type="Control" unique_id=1652038768 node_paths=PackedStringArray("popup", "music_slider", "sound_slider")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_con2f")
+popup = NodePath("Popup")
+music_slider = NodePath("Popup/VBoxContainer/HBoxContainer1/Music/MusicSlider")
+sound_slider = NodePath("Popup/VBoxContainer/HBoxContainer1/Sound/SoundSlider")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=68784815]
+modulate = Color(1, 0.3205644, 0.6818788, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_mhnvy")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1847018711]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -41.0
+offset_top = -50.5
+offset_right = 41.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1016924258]
+custom_minimum_size = Vector2(200, 400)
+layout_mode = 2
+theme = ExtResource("1_vjb58")
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="Play" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=707624021]
+layout_mode = 2
+text = "KEY_PLAY"
+
+[node name="Settings" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=400673355]
+layout_mode = 2
+text = "KEY_SETTING"
+
+[node name="Credits" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=786149281]
+layout_mode = 2
+text = "KEY_CREDIT"
+
+[node name="Quit" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1620909584]
+layout_mode = 2
+text = "KEY_QUIT"
+
+[node name="Logo" type="TextureRect" parent="HBoxContainer" unique_id=370673105]
+custom_minimum_size = Vector2(600, 600)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_con2f")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Popup" parent="." unique_id=1702421579 instance=ExtResource("5_4ytvr")]
+visible = false
+layout_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Popup" unique_id=1441075633]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -34.0
+offset_right = 400.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+
+[node name="HBoxContainer1" type="HBoxContainer" parent="Popup/VBoxContainer" unique_id=1020952317]
+layout_mode = 2
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="Music" type="VBoxContainer" parent="Popup/VBoxContainer/HBoxContainer1" unique_id=558142842]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Popup/VBoxContainer/HBoxContainer1/Music" unique_id=929756790]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.5142951, 0.17403418, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_g3eks")
+theme_override_font_sizes/font_size = 40
+text = "MUSIC"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicSlider" type="HSlider" parent="Popup/VBoxContainer/HBoxContainer1/Music" unique_id=803000224]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+
+[node name="Sound" type="VBoxContainer" parent="Popup/VBoxContainer/HBoxContainer1" unique_id=167885093]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Popup/VBoxContainer/HBoxContainer1/Sound" unique_id=1944254605]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.5142951, 0.17403418, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_g3eks")
+theme_override_font_sizes/font_size = 40
+text = "SOUND"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SoundSlider" type="HSlider" parent="Popup/VBoxContainer/HBoxContainer1/Sound" unique_id=1892755947]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Popup/VBoxContainer" unique_id=804595381]
+layout_mode = 2
+alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Popup/VBoxContainer/HBoxContainer2" unique_id=1609231170]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Popup/VBoxContainer/HBoxContainer2/HBoxContainer" unique_id=1517406422]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.5142951, 0.17403418, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_g3eks")
+theme_override_font_sizes/font_size = 40
+text = "LANGUAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Popup/VBoxContainer/HBoxContainer2/HBoxContainer" unique_id=569168983]
+layout_mode = 2
+
+[node name="English" type="Button" parent="Popup/VBoxContainer/HBoxContainer2/HBoxContainer/VBoxContainer" unique_id=652511964]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_g3eks")
+theme_override_font_sizes/font_size = 30
+text = "English"
+
+[node name="German" type="Button" parent="Popup/VBoxContainer/HBoxContainer2/HBoxContainer/VBoxContainer" unique_id=1133984355]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_g3eks")
+theme_override_font_sizes/font_size = 30
+text = "Deutsch"
+
+[node name="Vietnamese" type="Button" parent="Popup/VBoxContainer/HBoxContainer2/HBoxContainer/VBoxContainer" unique_id=717976490]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_g3eks")
+theme_override_font_sizes/font_size = 30
+text = "Tiếng Việt"
+
+[connection signal="mouse_entered" from="HBoxContainer/VBoxContainer/Play" to="." method="_on_play_mouse_entered"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="mouse_entered" from="HBoxContainer/VBoxContainer/Settings" to="." method="_on_settings_mouse_entered"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="mouse_entered" from="HBoxContainer/VBoxContainer/Credits" to="." method="_on_credits_mouse_entered"]
+[connection signal="mouse_entered" from="HBoxContainer/VBoxContainer/Quit" to="." method="_on_quit_mouse_entered"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Quit" to="." method="_on_quit_pressed"]
+[connection signal="value_changed" from="Popup/VBoxContainer/HBoxContainer1/Music/MusicSlider" to="." method="_on_music_slider_value_changed"]
+[connection signal="value_changed" from="Popup/VBoxContainer/HBoxContainer1/Sound/SoundSlider" to="." method="_on_sound_slider_value_changed"]
+[connection signal="pressed" from="Popup/VBoxContainer/HBoxContainer2/HBoxContainer/VBoxContainer/English" to="." method="_on_english_pressed"]
+[connection signal="pressed" from="Popup/VBoxContainer/HBoxContainer2/HBoxContainer/VBoxContainer/German" to="." method="_on_german_pressed"]
+[connection signal="pressed" from="Popup/VBoxContainer/HBoxContainer2/HBoxContainer/VBoxContainer/Vietnamese" to="." method="_on_vietnamese_pressed"]

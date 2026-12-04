@@ -1,0 +1,274 @@
+[gd_scene format=3 uid="uid://cq0bokrx80qx7"]
+
+[ext_resource type="Texture2D" uid="uid://bbnemr5kvkdmm" path="res://Mini-Project 3/assets/bgs/bg_back.png" id="1_gbkbu"]
+[ext_resource type="Script" uid="uid://didkqt3uvfmqe" path="res://Mini-Project 3/scripts/gameplay_right_view.gd" id="1_vm8aa"]
+[ext_resource type="Texture2D" uid="uid://e3cmt8efxbtj" path="res://Mini-Project 3/assets/props/window_left.png" id="2_vm8aa"]
+[ext_resource type="PackedScene" uid="uid://c8nxbwodl6anx" path="res://Mini-Project 3/scenes/item.tscn" id="3_ceq3v"]
+[ext_resource type="Texture2D" uid="uid://dsrr5x3pguwx1" path="res://Mini-Project 3/assets/items/flower_purple.png" id="4_crstb"]
+[ext_resource type="Texture2D" uid="uid://du15v77aq0i7x" path="res://Mini-Project 3/assets/items/flower_orange.png" id="5_byc2h"]
+[ext_resource type="Texture2D" uid="uid://bkipx0spj6ksj" path="res://Mini-Project 3/assets/props/window_right.png" id="6_c0csn"]
+[ext_resource type="Texture2D" uid="uid://b7a1nt8d801j0" path="res://Mini-Project 3/assets/items/flower_blue.png" id="7_y87h4"]
+[ext_resource type="Texture2D" uid="uid://bew18bngdqx80" path="res://Mini-Project 3/assets/items/flower_green.png" id="8_6n5p6"]
+[ext_resource type="Texture2D" uid="uid://by16pa2coyhcs" path="res://Mini-Project 3/assets/items/lamp_tug.png" id="9_y3bvl"]
+[ext_resource type="Texture2D" uid="uid://b3duasmujdhma" path="res://Mini-Project 3/assets/props/window_lock.png" id="10_bu8kl"]
+[ext_resource type="Texture2D" uid="uid://cx1gqyjv3w7d3" path="res://Mini-Project 3/assets/props/knob_green.png" id="11_0cfll"]
+[ext_resource type="PackedScene" uid="uid://flpsrr75503v" path="res://Mini-Project 3/scenes/nav_arrow_left.tscn" id="13_c0csn"]
+[ext_resource type="PackedScene" uid="uid://bkwixflff4hq7" path="res://Mini-Project 3/scenes/nav_arrow_right.tscn" id="14_y87h4"]
+[ext_resource type="PackedScene" uid="uid://dx36m0igbvvd8" path="res://Mini-Project 3/scenes/hud.tscn" id="16_y87h4"]
+[ext_resource type="PackedScene" uid="uid://c0y3qnwdx88sm" path="res://Mini-Project 3/scenes/comment.tscn" id="17_6n5p6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u5f7l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sqtar"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_67d6o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5vu4g"]
+
+[node name="RightView" type="Control" unique_id=800480049 node_paths=PackedStringArray("window_knob", "window_lock", "left_left_side", "left_right_side", "right_left_side", "right_right_side", "lamp_tug_item", "comment_bar")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_vm8aa")
+window_knob = NodePath("Props/WindowLock/WindowKnob")
+window_lock = NodePath("Props/WindowLock")
+left_left_side = NodePath("Props/LeftWindow/LeftLeftSide")
+left_right_side = NodePath("Props/LeftWindow/LeftRightSide")
+right_left_side = NodePath("Props/RightWindow/RightLeftSide")
+right_right_side = NodePath("Props/RightWindow/RightRightSide")
+lamp_tug_item = NodePath("Props/LampTug")
+comment_bar = NodePath("Comment")
+
+[node name="Props" type="Control" parent="." unique_id=631967449]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BG" type="TextureRect" parent="Props" unique_id=1793397326]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_gbkbu")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="LeftWindow" type="TextureRect" parent="Props" unique_id=375970657]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -366.5
+offset_top = -276.0
+offset_right = -97.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_vm8aa")
+
+[node name="LeftLeftSide" type="Button" parent="Props/LeftWindow" unique_id=2110468052]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.5
+offset_top = -228.0
+offset_right = -0.5
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5f7l")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sqtar")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_67d6o")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_5vu4g")
+
+[node name="PurpleFlower" parent="Props/LeftWindow/LeftLeftSide" unique_id=1952711275 instance=ExtResource("3_ceq3v")]
+layout_mode = 1
+texture_normal = ExtResource("4_crstb")
+item_name = "purple_flower"
+item_icon = ExtResource("4_crstb")
+item_type = 0
+
+[node name="LeftRightSide" type="Button" parent="Props/LeftWindow" unique_id=350507161]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 3.5
+offset_top = -228.0
+offset_right = 103.5
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5f7l")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sqtar")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_67d6o")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_5vu4g")
+
+[node name="OrangeFlower" parent="Props/LeftWindow/LeftRightSide" unique_id=2129471427 instance=ExtResource("3_ceq3v")]
+layout_mode = 1
+texture_normal = ExtResource("5_byc2h")
+item_name = "orange_flower"
+item_icon = ExtResource("5_byc2h")
+item_type = 0
+
+[node name="RightWindow" type="TextureRect" parent="Props" unique_id=1285540564]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 81.5
+offset_top = -276.0
+offset_right = 350.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_c0csn")
+
+[node name="RightLeftSide" type="Button" parent="Props/RightWindow" unique_id=1697428933]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.5
+offset_top = -228.0
+offset_right = -0.5
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5f7l")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sqtar")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_67d6o")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_5vu4g")
+
+[node name="BlueFlower" parent="Props/RightWindow/RightLeftSide" unique_id=293240934 instance=ExtResource("3_ceq3v")]
+layout_mode = 1
+texture_normal = ExtResource("7_y87h4")
+item_name = "blue_flower"
+item_icon = ExtResource("7_y87h4")
+item_type = 0
+
+[node name="RightRightSide" type="Button" parent="Props/RightWindow" unique_id=1911319248]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 3.5
+offset_top = -228.0
+offset_right = 103.5
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_u5f7l")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sqtar")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_67d6o")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_5vu4g")
+
+[node name="GreenFlower" parent="Props/RightWindow/RightRightSide" unique_id=1219867021 instance=ExtResource("3_ceq3v")]
+layout_mode = 1
+texture_normal = ExtResource("8_6n5p6")
+item_name = "green_flower"
+item_icon = ExtResource("8_6n5p6")
+item_type = 0
+
+[node name="LampTug" parent="Props" unique_id=828087502 instance=ExtResource("3_ceq3v")]
+layout_mode = 1
+offset_left = 449.00003
+offset_top = -129.00002
+offset_right = 449.0
+offset_bottom = -129.0
+scale = Vector2(0.1977465, 0.1977465)
+texture_normal = ExtResource("9_y3bvl")
+item_name = "lamp_tug"
+item_icon = ExtResource("9_y3bvl")
+item_type = 0
+
+[node name="WindowLock" type="TextureRect" parent="Props" unique_id=639508036]
+z_index = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 31.0
+offset_top = -308.0
+offset_right = 401.0
+offset_bottom = 52.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_bu8kl")
+
+[node name="WindowKnob" type="TextureButton" parent="Props/WindowLock" unique_id=35801972]
+layout_mode = 0
+offset_left = 222.0
+offset_top = 140.0
+offset_right = 309.0
+offset_bottom = 219.0
+pivot_offset = Vector2(43.5, 39.5)
+texture_normal = ExtResource("11_0cfll")
+
+[node name="LeftArrow" parent="." unique_id=1520613563 instance=ExtResource("13_c0csn")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 16.0
+offset_top = -50.0
+offset_right = 116.0
+offset_bottom = 50.0
+grow_vertical = 2
+
+[node name="RightArrow" parent="." unique_id=2074320795 instance=ExtResource("14_y87h4")]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -50.0
+offset_right = -16.0
+offset_bottom = 50.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="HUD" parent="." unique_id=157010752 instance=ExtResource("16_y87h4")]
+layout_mode = 1
+
+[node name="Comment" parent="." unique_id=100854290 instance=ExtResource("17_6n5p6")]
+layout_mode = 1
+
+[connection signal="pressed" from="Props/LeftWindow/LeftLeftSide" to="." method="_on_left_left_side_pressed"]
+[connection signal="pressed" from="Props/LeftWindow/LeftRightSide" to="." method="_on_left_right_side_pressed"]
+[connection signal="pressed" from="Props/RightWindow/RightLeftSide" to="." method="_on_right_left_side_pressed"]
+[connection signal="pressed" from="Props/RightWindow/RightRightSide" to="." method="_on_right_right_side_pressed"]
+[connection signal="pressed" from="Props/WindowLock/WindowKnob" to="." method="_on_window_knob_pressed"]
+[connection signal="pressed" from="LeftArrow" to="." method="_on_left_arrow_pressed"]
+[connection signal="pressed" from="RightArrow" to="." method="_on_right_arrow_pressed"]

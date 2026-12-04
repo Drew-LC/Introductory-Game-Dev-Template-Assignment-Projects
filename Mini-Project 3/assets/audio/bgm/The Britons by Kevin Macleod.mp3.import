@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnfsk80t0tjcp"
+path="res://.godot/imported/The Britons by Kevin Macleod.mp3-241fd9de9682656c8fe09525f4cfaf88.mp3str"
+
+[deps]
+
+source_file="res://Mini-Project 3/assets/audio/bgm/The Britons by Kevin Macleod.mp3"
+dest_files=["res://.godot/imported/The Britons by Kevin Macleod.mp3-241fd9de9682656c8fe09525f4cfaf88.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://dx36m0igbvvd8"]
+
+[ext_resource type="Texture2D" uid="uid://b36eal1ncgm5n" path="res://assets/hud/hud.png" id="1_6fi6k"]
+[ext_resource type="Script" uid="uid://hecxq2ef3lpk" path="res://scripts/hud.gd" id="2_047uy"]
+[ext_resource type="FontFile" uid="uid://6nnj8w1ravaw" path="res://fonts/BebasNeue-Regular.ttf" id="2_uo2fv"]
+[ext_resource type="Texture2D" uid="uid://idd6yu0nemj" path="res://assets/hud/player_container.png" id="3_047uy"]
+[ext_resource type="Script" uid="uid://da5spqfx1yh7a" path="res://scripts/inventory.gd" id="4_047uy"]
+[ext_resource type="PackedScene" uid="uid://8nf45dhbgvh" path="res://scenes/player.tscn" id="5_uo2fv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l1v76"]
+bg_color = Color(0.99344534, 0.6403062, 0.38283822, 1)
+border_color = Color(0.99776286, 0.71769065, 0.7417312, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_left = 50
+expand_margin_left = 15.0
+expand_margin_top = 10.0
+expand_margin_right = 20.0
+expand_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ct7aa"]
+bg_color = Color(0.553108, 0.20410466, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.99776286, 0.71769065, 0.7417312, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_left = 50
+expand_margin_left = 15.0
+expand_margin_top = 10.0
+expand_margin_right = 20.0
+expand_margin_bottom = 5.0
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ocj2s"]
+bg_color = Color(0.43953222, 0.59597665, 0.8120186, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.43696126, 0.8696541, 0.9993945, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_left = 50
+expand_margin_left = 15.0
+expand_margin_top = 10.0
+expand_margin_right = 20.0
+expand_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t0tdj"]
+bg_color = Color(0.3115129, 0.12808499, 0.014310957, 1)
+skew = Vector2(0.05, 0)
+border_color = Color(0.70338696, 0.13267294, 0.057113588, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0.30534443, 0.058310106, 0, 1)
+shadow_size = 3
+
+[sub_resource type="Theme" id="Theme_din8e"]
+Button/font_sizes/font_size = 75
+Button/fonts/font = ExtResource("2_uo2fv")
+Button/styles/hover = SubResource("StyleBoxFlat_l1v76")
+Button/styles/normal = SubResource("StyleBoxFlat_ct7aa")
+Button/styles/pressed = SubResource("StyleBoxFlat_ocj2s")
+Panel/styles/panel = SubResource("StyleBoxFlat_t0tdj")
+
+[node name="HUD" type="TextureRect" unique_id=157010752]
+custom_minimum_size = Vector2(0, 100)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -106.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("1_6fi6k")
+script = ExtResource("2_047uy")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1979229646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_din8e")
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="Menu" type="Button" parent="HBoxContainer" unique_id=795023390]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 40
+text = "KEY_MENU"
+
+[node name="Inventory" type="HBoxContainer" parent="HBoxContainer" unique_id=22227032]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+script = ExtResource("4_047uy")
+
+[node name="Panel1" type="Panel" parent="HBoxContainer/Inventory" unique_id=2073115630]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="Panel2" type="Panel" parent="HBoxContainer/Inventory" unique_id=1370257521]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="Panel3" type="Panel" parent="HBoxContainer/Inventory" unique_id=1127203785]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="Panel4" type="Panel" parent="HBoxContainer/Inventory" unique_id=777919058]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="Panel5" type="Panel" parent="HBoxContainer/Inventory" unique_id=1858998091]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="Panel6" type="Panel" parent="HBoxContainer/Inventory" unique_id=681045172]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="Panel7" type="Panel" parent="HBoxContainer/Inventory" unique_id=1088838600]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+
+[node name="PlayerContainer" type="TextureRect" parent="HBoxContainer" unique_id=2013966593]
+custom_minimum_size = Vector2(150, 100)
+layout_mode = 2
+texture = ExtResource("3_047uy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Player" parent="HBoxContainer/PlayerContainer" unique_id=455888961 instance=ExtResource("5_uo2fv")]
+position = Vector2(74, 62)
+
+[connection signal="pressed" from="HBoxContainer/Menu" to="." method="_on_menu_pressed"]

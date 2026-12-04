@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://d3eblt4r1eqi7"]
+
+[ext_resource type="Script" uid="uid://dr5i6y2sn0hgm" path="res://Mini-Project 3/scripts/audio_manager.gd" id="1_8qd8g"]
+[ext_resource type="AudioStream" uid="uid://m7q0ha0icbqc" path="res://Mini-Project 3/assets/audio/bgm/Grand Dark Waltz Allegro by Kevin Macleod.mp3" id="4_kq7b2"]
+[ext_resource type="AudioStream" uid="uid://cnfsk80t0tjcp" path="res://Mini-Project 3/assets/audio/bgm/The Britons by Kevin Macleod.mp3" id="5_02gw7"]
+[ext_resource type="AudioStream" uid="uid://ens6kb6t4r6w" path="res://Mini-Project 3/assets/audio/sfx/Pop11 by lbrady240.wav" id="5_kq7b2"]
+[ext_resource type="AudioStream" uid="uid://dpesp6eia87ok" path="res://Mini-Project 3/assets/audio/sfx/inserting_key_4 by Dragon20C.ogg" id="6_02gw7"]
+
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_t0tdj"]
+clip_count = 2
+clip_0/name = &"Track1"
+clip_0/stream = ExtResource("5_02gw7")
+clip_0/auto_advance = 0
+clip_1/name = &"Track2"
+clip_1/stream = ExtResource("4_kq7b2")
+clip_1/auto_advance = 0
+_transitions = {
+Vector2i(-1, -1): {
+"fade_beats": 1.0,
+"fade_mode": 3,
+"from_time": 1,
+"to_time": 0
+}
+}
+
+[node name="AudioManager" type="Node" unique_id=2084086380]
+script = ExtResource("1_8qd8g")
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=871019851]
+stream = SubResource("AudioStreamInteractive_t0tdj")
+bus = &"BGM"
+
+[node name="SFX" type="Node" parent="." unique_id=2104326568]
+
+[node name="Pop" type="AudioStreamPlayer" parent="SFX" unique_id=954694649]
+stream = ExtResource("5_kq7b2")
+bus = &"SFX"
+
+[node name="Key" type="AudioStreamPlayer" parent="SFX" unique_id=308696913]
+stream = ExtResource("6_02gw7")
+bus = &"SFX"

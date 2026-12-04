@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://cytse32yfi5d8"]
+
+[ext_resource type="Script" uid="uid://juhxhxg0fe1" path="res://Mini-Project 1/scripts/world.gd" id="1_4wyf3"]
+[ext_resource type="Texture2D" uid="uid://cpn7mvs65sfpx" path="res://Mini-Project 1/assets/background.png" id="1_nnsk1"]
+[ext_resource type="PackedScene" uid="uid://cyiyf7kbafeam" path="res://Mini-Project 1/scenes/player.tscn" id="2_rwgxs"]
+[ext_resource type="Script" uid="uid://c80dcv6br67pf" path="res://Mini-Project 1/scripts/label.gd" id="4_k0juu"]
+[ext_resource type="Texture2D" uid="uid://cs0h0grku7ggs" path="res://Mini-Project 3/assets/hud/popup_button_normal.png" id="5_ulekc"]
+[ext_resource type="Texture2D" uid="uid://bk7y6ufcakuyy" path="res://Mini-Project 3/assets/hud/popup_button_pressed.png" id="6_rt845"]
+[ext_resource type="Texture2D" uid="uid://dpuvin6nyxh3w" path="res://Mini-Project 3/assets/hud/popup_button_hover.png" id="7_8ep33"]
+
+[node name="World" type="Node2D" unique_id=1575047361]
+script = ExtResource("1_4wyf3")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=961873890]
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("1_nnsk1")
+centered = false
+
+[node name="Player" parent="." unique_id=1469156888 instance=ExtResource("2_rwgxs")]
+position = Vector2(583, 459)
+
+[node name="Label" type="Label" parent="." unique_id=1890640802]
+z_index = 1
+offset_left = 16.0
+offset_top = 561.0
+offset_right = 230.0
+offset_bottom = 630.0
+size_flags_vertical = 0
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "SCORE: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_k0juu")
+
+[node name="CoinTimer" type="Timer" parent="." unique_id=991939962]
+wait_time = 0.5
+autostart = true
+
+[node name="EnemyTimer" type="Timer" parent="." unique_id=1290428933]
+wait_time = 0.5
+autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1810312331]
+
+[node name="ExitButton" type="TextureButton" parent="CanvasLayer" unique_id=1926037607]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 113.0
+offset_bottom = 120.0
+texture_normal = ExtResource("5_ulekc")
+texture_pressed = ExtResource("6_rt845")
+texture_hover = ExtResource("7_8ep33")
+
+[connection signal="area_exited" from="Player" to="." method="_on_character_body_2d_area_exited"]
+[connection signal="increase_score" from="Player" to="Label" method="_on_character_body_2d_increase_score"]
+[connection signal="timeout" from="CoinTimer" to="." method="_on_coin_timer_timeout"]
+[connection signal="timeout" from="EnemyTimer" to="." method="_on_enemy_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/ExitButton" to="." method="_on_exit_button_pressed"]

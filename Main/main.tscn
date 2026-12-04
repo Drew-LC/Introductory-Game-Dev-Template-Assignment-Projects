@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://bfdiu6jhkrary"]
+
+[ext_resource type="Script" uid="uid://cf2dudkv02bhk" path="res://Main/main.gd" id="1_yh5la"]
+[ext_resource type="Texture2D" uid="uid://blte7b07qxobd" path="res://Main/MiniProject1.png" id="2_eunhr"]
+[ext_resource type="Texture2D" uid="uid://bdpy0filyhiy4" path="res://Main/MiniProject2.png" id="3_k3v36"]
+[ext_resource type="FontFile" uid="uid://6nnj8w1ravaw" path="res://Mini-Project 3/fonts/BebasNeue-Regular.ttf" id="3_liyct"]
+[ext_resource type="Texture2D" uid="uid://bnububgmuic06" path="res://Main/MiniProject3.png" id="4_liyct"]
+
+[node name="Main" type="Control" unique_id=468327799]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yh5la")
+
+[node name="BG" type="ColorRect" parent="." unique_id=951161108]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7323964, 0.31065613, 0.6521274, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1798596819]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -454.0
+offset_top = -150.0
+offset_right = 454.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+
+[node name="Project1" type="TextureButton" parent="HBoxContainer" unique_id=1915328591]
+layout_mode = 2
+texture_normal = ExtResource("2_eunhr")
+stretch_mode = 5
+
+[node name="Label1" type="Label" parent="HBoxContainer/Project1" unique_id=673547986]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -146.0
+offset_top = -229.5
+offset_right = 146.0
+offset_bottom = -169.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.04404138, 0.53232265, 0.86897707, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_liyct")
+theme_override_font_sizes/font_size = 50
+text = "Mini-Project 1"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="HBoxContainer/Project1" unique_id=1492640514]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -146.0
+offset_top = 170.5
+offset_right = 146.0
+offset_bottom = 230.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.04404138, 0.53232265, 0.86897707, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_liyct")
+theme_override_font_sizes/font_size = 50
+text = "Dodge-The-Squares"
+horizontal_alignment = 1
+
+[node name="Project2" type="TextureButton" parent="HBoxContainer" unique_id=124597018]
+layout_mode = 2
+texture_normal = ExtResource("3_k3v36")
+stretch_mode = 5
+
+[node name="Label1" type="Label" parent="HBoxContainer/Project2" unique_id=298272268]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -146.0
+offset_top = -229.5
+offset_right = 146.0
+offset_bottom = -169.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.04404138, 0.53232265, 0.86897707, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_liyct")
+theme_override_font_sizes/font_size = 50
+text = "Mini-Project 2"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="HBoxContainer/Project2" unique_id=1524179126]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -146.0
+offset_top = 170.5
+offset_right = 146.0
+offset_bottom = 230.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.04404138, 0.53232265, 0.86897707, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_liyct")
+theme_override_font_sizes/font_size = 50
+text = "Platformer"
+horizontal_alignment = 1
+
+[node name="Project3" type="TextureButton" parent="HBoxContainer" unique_id=219232057]
+layout_mode = 2
+texture_normal = ExtResource("4_liyct")
+stretch_mode = 5
+
+[node name="Label1" type="Label" parent="HBoxContainer/Project3" unique_id=1394116871]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -146.0
+offset_top = -229.5
+offset_right = 146.0
+offset_bottom = -169.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.04404138, 0.53232265, 0.86897707, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_liyct")
+theme_override_font_sizes/font_size = 50
+text = "Mini-Project 3"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="HBoxContainer/Project3" unique_id=1121594507]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -146.0
+offset_top = 170.5
+offset_right = 146.0
+offset_bottom = 230.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.04404138, 0.53232265, 0.86897707, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_liyct")
+theme_override_font_sizes/font_size = 50
+text = "Escape Room"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="HBoxContainer/Project1" to="." method="_on_project_1_pressed"]
+[connection signal="pressed" from="HBoxContainer/Project2" to="." method="_on_project_2_pressed"]
+[connection signal="pressed" from="HBoxContainer/Project3" to="." method="_on_project_3_pressed"]

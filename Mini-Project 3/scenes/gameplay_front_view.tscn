@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://cgf04uiltipup"]
+
+[ext_resource type="Texture2D" uid="uid://ya48iisso7v3" path="res://assets/bgs/bg_front.png" id="1_fy54g"]
+[ext_resource type="Script" uid="uid://bub2yi8ggh66f" path="res://scripts/gameplay_front_view.gd" id="1_jwgka"]
+[ext_resource type="Texture2D" uid="uid://co73ae61xf2dx" path="res://assets/props/blue_door.png" id="2_jwgka"]
+[ext_resource type="Texture2D" uid="uid://cd5hbtk4islu5" path="res://assets/props/knob_blue.png" id="3_bc8v2"]
+[ext_resource type="PackedScene" uid="uid://flpsrr75503v" path="res://scenes/nav_arrow_left.tscn" id="5_cqhrg"]
+[ext_resource type="PackedScene" uid="uid://bkwixflff4hq7" path="res://scenes/nav_arrow_right.tscn" id="6_314a0"]
+[ext_resource type="PackedScene" uid="uid://dx36m0igbvvd8" path="res://scenes/hud.tscn" id="7_73fmu"]
+[ext_resource type="PackedScene" uid="uid://c0y3qnwdx88sm" path="res://scenes/comment.tscn" id="8_3rwjk"]
+[ext_resource type="PackedScene" uid="uid://c8sqs637t7lq6" path="res://scenes/popup.tscn" id="9_73fmu"]
+[ext_resource type="FontFile" uid="uid://cctaqgpdjupt" path="res://fonts/RobotoCondensed-VariableFont_wght.ttf" id="10_3rwjk"]
+
+[node name="FrontView" type="Control" unique_id=2127792097 node_paths=PackedStringArray("door_knob", "comment_bar", "popup")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_jwgka")
+door_knob = NodePath("Props/Door/DoorKnob")
+comment_bar = NodePath("Comment")
+popup = NodePath("Popup")
+
+[node name="Props" type="Control" parent="." unique_id=1434246106]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="TextureRect" parent="Props" unique_id=768909781]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fy54g")
+expand_mode = 1
+
+[node name="Door" type="TextureRect" parent="Props" unique_id=1881976137]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -144.5
+offset_top = -261.0
+offset_right = 144.5
+offset_bottom = 145.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_jwgka")
+stretch_mode = 3
+
+[node name="DoorKnob" type="TextureButton" parent="Props/Door" unique_id=370003185]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 18.0
+offset_top = -17.0
+offset_right = 93.0
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(37.5, 38)
+texture_normal = ExtResource("3_bc8v2")
+
+[node name="LeftArrow" parent="." unique_id=1520613563 instance=ExtResource("5_cqhrg")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 16.0
+offset_top = -50.0
+offset_right = 116.0
+offset_bottom = 50.0
+grow_vertical = 2
+
+[node name="RightArrow" parent="." unique_id=2074320795 instance=ExtResource("6_314a0")]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -50.0
+offset_right = -16.0
+offset_bottom = 50.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="HUD" parent="." unique_id=157010752 instance=ExtResource("7_73fmu")]
+layout_mode = 1
+
+[node name="Comment" parent="." unique_id=100854290 instance=ExtResource("8_3rwjk")]
+layout_mode = 1
+
+[node name="Popup" parent="." unique_id=1702421579 instance=ExtResource("9_73fmu")]
+visible = false
+layout_mode = 1
+
+[node name="Label" type="Label" parent="Popup" unique_id=310822590]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -180.5
+offset_top = -156.0
+offset_right = 180.5
+offset_bottom = 156.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.5142951, 0.17403418, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("10_3rwjk")
+theme_override_font_sizes/font_size = 70
+text = "Congrats!
+
+You beat the level.
+
+Try again?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Props/Door/DoorKnob" to="." method="_on_door_knob_pressed"]
+[connection signal="pressed" from="LeftArrow" to="." method="_on_left_arrow_pressed"]
+[connection signal="pressed" from="RightArrow" to="." method="_on_right_arrow_pressed"]

@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://cojxgabh7qf4n"]
+
+[ext_resource type="Script" uid="uid://bvqb783e3eduj" path="res://scripts/gameplay_left_view.gd" id="1_b4ki6"]
+[ext_resource type="Texture2D" uid="uid://d1ktmrug8bvj2" path="res://assets/bgs/bg_left.png" id="1_ruu7q"]
+[ext_resource type="Texture2D" uid="uid://danxav2i6jqyt" path="res://assets/props/table.png" id="2_b4ki6"]
+[ext_resource type="Texture2D" uid="uid://bb4vhu16ixv0h" path="res://assets/props/lampstand.png" id="3_vdlyn"]
+[ext_resource type="Texture2D" uid="uid://by16pa2coyhcs" path="res://assets/items/lamp_tug.png" id="4_ljl5l"]
+[ext_resource type="PackedScene" uid="uid://c8nxbwodl6anx" path="res://scenes/item.tscn" id="5_660yc"]
+[ext_resource type="Texture2D" uid="uid://oc1necwckfge" path="res://assets/items/key_red.png" id="6_x4q0p"]
+[ext_resource type="Texture2D" uid="uid://c1258lo4rmj53" path="res://assets/props/lampshade_off.png" id="7_pc0ij"]
+[ext_resource type="Texture2D" uid="uid://8cegjuia8yox" path="res://assets/props/lampshade_on.png" id="8_8k1oh"]
+[ext_resource type="PackedScene" uid="uid://flpsrr75503v" path="res://scenes/nav_arrow_left.tscn" id="10_x4q0p"]
+[ext_resource type="PackedScene" uid="uid://bkwixflff4hq7" path="res://scenes/nav_arrow_right.tscn" id="11_pc0ij"]
+[ext_resource type="PackedScene" uid="uid://dx36m0igbvvd8" path="res://scenes/hud.tscn" id="12_8k1oh"]
+[ext_resource type="PackedScene" uid="uid://c0y3qnwdx88sm" path="res://scenes/comment.tscn" id="13_xnsxa"]
+
+[node name="LeftView" type="Control" unique_id=960943710 node_paths=PackedStringArray("lamp_shade", "lamp_tug_button", "red_key", "comment_bar")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_b4ki6")
+lamp_shade = NodePath("Props/LampShade")
+lamp_tug_button = NodePath("Props/LampStand/LampTug")
+red_key = NodePath("Props/RedKey")
+comment_bar = NodePath("Comment")
+
+[node name="Props" type="Control" parent="." unique_id=143763139]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BG" type="TextureRect" parent="Props" unique_id=1836724505]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ruu7q")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Table" type="TextureRect" parent="Props" unique_id=1849390298]
+layout_mode = 0
+offset_left = 349.0
+offset_top = 289.0
+offset_right = 781.0
+offset_bottom = 504.0
+texture = ExtResource("2_b4ki6")
+
+[node name="LampStand" type="TextureRect" parent="Props" unique_id=976963160]
+layout_mode = 0
+offset_left = 516.0
+offset_top = 133.0
+offset_right = 615.0
+offset_bottom = 289.0
+texture = ExtResource("3_vdlyn")
+
+[node name="LampTug" type="TextureButton" parent="Props/LampStand" unique_id=2053459420]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 37.5
+offset_top = -87.0
+offset_right = 51.5
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.4646399, 1.4646399)
+toggle_mode = true
+texture_normal = ExtResource("4_ljl5l")
+stretch_mode = 5
+
+[node name="RedKey" parent="Props" unique_id=1952711275 instance=ExtResource("5_660yc")]
+layout_mode = 1
+offset_left = 482.0
+offset_top = 115.0
+offset_right = 442.0
+offset_bottom = 75.0
+scale = Vector2(0.14249428, 0.14249428)
+texture_normal = ExtResource("6_x4q0p")
+item_name = "red_key"
+item_icon = ExtResource("6_x4q0p")
+item_type = 0
+
+[node name="LampShade" type="TextureButton" parent="Props" unique_id=1515646784]
+z_index = 1
+layout_mode = 0
+offset_left = 468.0
+offset_top = 93.0
+offset_right = 603.0
+offset_bottom = 179.0
+scale = Vector2(1.4125481, 1.4125481)
+texture_normal = ExtResource("7_pc0ij")
+texture_disabled = ExtResource("8_8k1oh")
+
+[node name="LeftArrow" parent="." unique_id=1520613563 instance=ExtResource("10_x4q0p")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 16.0
+offset_top = -50.0
+offset_right = 116.0
+offset_bottom = 50.0
+grow_vertical = 2
+
+[node name="RightArrow" parent="." unique_id=2074320795 instance=ExtResource("11_pc0ij")]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -50.0
+offset_right = -16.0
+offset_bottom = 50.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="HUD" parent="." unique_id=157010752 instance=ExtResource("12_8k1oh")]
+layout_mode = 1
+
+[node name="Comment" parent="." unique_id=100854290 instance=ExtResource("13_xnsxa")]
+layout_mode = 1
+
+[connection signal="toggled" from="Props/LampStand/LampTug" to="." method="_on_lamp_tug_toggled"]
+[connection signal="pressed" from="Props/LampShade" to="." method="_on_lamp_shade_pressed"]
+[connection signal="pressed" from="LeftArrow" to="." method="_on_left_arrow_pressed"]
+[connection signal="pressed" from="RightArrow" to="." method="_on_right_arrow_pressed"]
