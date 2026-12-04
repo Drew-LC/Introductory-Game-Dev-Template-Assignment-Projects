@@ -9,7 +9,7 @@ enum STATE {LOCATION = 0, INVENTORY = 1, CURSOR = 2}
 @export var item_type : STATE
 
 # Miscellaneous properties.
-@onready var item = "uid://c8nxbwodl6anx"
+@onready var item = preload("uid://c8nxbwodl6anx")
 @onready var panel_position
 
 # Runs upon booting the game up.

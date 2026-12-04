@@ -4,7 +4,7 @@ extends Node
 
 #Onready variables for the nodes.
 @onready var bgm: AudioStreamPlayer = $BGM
-@onready var amb: AudioStreamPlayer = $AMB
+#@onready var amb: AudioStreamPlayer = $AMB
 
 # In any scene, call on AudioManager.play_music(name) to start playing the music with the name parameter.
 # To "stop" the music, add a new clip called "Silence" and give it an audio file that is just silence, and make it change to "Silence".
@@ -29,7 +29,7 @@ func stop_sound(audio : String) -> void:
 
 # In any scene, call on AudioManager.play_ambience(name) to start playing the music with the name parameter.
 # Ditto in terms of making a silent ambience to "stop" any ambience.
-func play_ambience(audio : String) -> void:
-	if not amb.playing:
-		amb.play()
-	amb.get_stream_playback().switch_to_clip_by_name(audio)
+#func play_ambience(audio : String) -> void:
+	#if not amb.playing:
+		#amb.play()
+	#amb.get_stream_playback().switch_to_clip_by_name(audio)

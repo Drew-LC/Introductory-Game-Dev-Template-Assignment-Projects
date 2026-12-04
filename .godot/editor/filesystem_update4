@@ -1,0 +1,7 @@
+res://Mini-Project 3/localization/miniproject3translation.en.translation
+res://Mini-Project 3/localization/miniproject3translation.vi.translation
+res://Mini-Project 3/localization/miniproject3translation.de.translation
+res://Mini-Project 3/scripts/audio_manager.gd
+res://Mini-Project 3/scripts/item.gd
+res://Main/main.tscn
+res://Mini-Project 3/scripts/inventory.gd

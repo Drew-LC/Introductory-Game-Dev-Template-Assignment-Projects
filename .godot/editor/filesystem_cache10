@@ -1,0 +1,174 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796370439
+default_bus_layout.tres::AudioBusLayout::6236009298679290412::1796368900::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1796369033::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::3356946951537291546::1793903011::1796370440::1::::<><><>0<>0<>65e5183801edb4b5f881f201e4427849<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1796370290::0::1::::<><><>0<>0<><>::
+::res://Main/::1796368738
+main.gd::GDScript::5179741825799084804::1796367682::0::1::::<>Control<><>0<>0<><>::
+main.tscn::PackedScene::2744081129424846242::1796368738::0::1::::<><><>0<>0<><>::uid://cf2dudkv02bhk::::res://Main/main.gd<>uid://blte7b07qxobd::::res://Main/MiniProject1.png<>uid://bdpy0filyhiy4::::res://Main/MiniProject2.png<>uid://6nnj8w1ravaw::::res://Mini-Project 3/fonts/BebasNeue-Regular.ttf<>uid://bnububgmuic06::::res://Main/MiniProject3.png
+MiniProject1.png::CompressedTexture2D::3198021247034311253::1793904375::1796370441::1::::<><><>0<>0<>17401567490b0f8e3e2230c40e665c98<>res://.godot/imported/MiniProject1.png-1d8928285b6e38f37017654678b7c480.ctex::
+MiniProject2.png::CompressedTexture2D::2629455009099445381::1793904665::1796370441::1::::<><><>0<>0<>b6383253a409695e46ba31be5dc83319<>res://.godot/imported/MiniProject2.png-093aee9b12db87aec34298e9630ca3f1.ctex::
+MiniProject3.png::CompressedTexture2D::3340259701304028025::1793904758::1796370441::1::::<><><>0<>0<>36e4ebf96f03926f1c84a14655ff6759<>res://.godot/imported/MiniProject3.png-07e21c65d0a89967840e17835ecc7c9c.ctex::
+::res://Mini-Project 1/::1793908202
+::res://Mini-Project 1/assets/::1793908220
+background.png::CompressedTexture2D::5854476438300985081::1793908190::1796370441::1::::<><><>0<>0<>b9149d8f518f8daa7b86378647d54400<>res://.godot/imported/background.png-8762dbe4eeed0761a43aae358535b494.ctex::
+CoinShape.PNG::CompressedTexture2D::8410507722009553421::1793908190::1796370440::1::::<><><>0<>0<>405016c1a0cd49ee39819c3979aece0e<>res://.godot/imported/CoinShape.PNG-7fe1aea602025d7539e63f62f301225f.ctex::
+EnemyShape.PNG::CompressedTexture2D::8406966406720345195::1793908190::1796370440::1::::<><><>0<>0<>36c598979d2e5fcc58ea4e1783f87b4b<>res://.godot/imported/EnemyShape.PNG-cc503a13e6ffa34e0e585d55ebf3b344.ctex::
+PlayerShape.PNG::CompressedTexture2D::6366391106217066874::1793908190::1796370440::1::::<><><>0<>0<>d2ba4eb49de2661b070b08fbbc7c3c68<>res://.godot/imported/PlayerShape.PNG-83d1c770f3122c915a5ea8978eaa0157.ctex::
+::res://Mini-Project 1/scenes/::1793910284
+coin.tscn::PackedScene::6333496648291631959::1793908190::0::1::::<><><>0<>0<><>::uid://1x12eb0ohs0b::::res://scripts/coin.gd<>uid://dr3d3lnuk0wth::::res://assets/CoinShape.PNG
+enemy.tscn::PackedScene::770370546075062585::1793908190::0::1::::<><><>0<>0<><>::uid://dr1nrj07b16vf::::res://assets/EnemyShape.PNG<>uid://dg32slddk6vuc::::res://scripts/enemy.gd
+player.tscn::PackedScene::6475356469768262500::1793908190::0::1::::<><><>0<>0<><>::uid://bwb4v20ex54ty::::res://scripts/player.gd<>uid://cwx6scjjtmg8q::::res://assets/PlayerShape.PNG
+world.tscn::PackedScene::6497698354532535375::1793910284::0::1::::<><><>0<>0<><>::uid://juhxhxg0fe1::::res://Mini-Project 1/scripts/world.gd<>uid://cpn7mvs65sfpx::::res://Mini-Project 1/assets/background.png<>uid://cyiyf7kbafeam::::res://Mini-Project 1/scenes/player.tscn<>uid://c80dcv6br67pf::::res://Mini-Project 1/scripts/label.gd<>uid://cs0h0grku7ggs::::res://Mini-Project 3/assets/hud/popup_button_normal.png<>uid://bk7y6ufcakuyy::::res://Mini-Project 3/assets/hud/popup_button_pressed.png<>uid://dpuvin6nyxh3w::::res://Mini-Project 3/assets/hud/popup_button_hover.png
+::res://Mini-Project 1/scripts/::1793910284
+coin.gd::GDScript::1874017693972673171::1793908190::0::1::::<>Area2D<><>0<>0<><>::
+enemy.gd::GDScript::7639869775658331702::1793908190::0::1::::<>Area2D<><>0<>0<><>::
+label.gd::GDScript::7140869524807573355::1793908190::0::1::::<>Label<><>0<>0<><>::
+player.gd::GDScript::3934439372910358578::1793908190::0::1::::<>Area2D<><>0<>0<><>::
+world.gd::GDScript::19807460103907070::1793910284::0::1::::<>Node2D<><>0<>0<><>::
+::res://Mini-Project 2/::1796367647
+::res://Mini-Project 2/assets/::1794804563
+::res://Mini-Project 2/assets/enemy/::1796367650
+brackeys_slime_green.png::CompressedTexture2D::2667488037774602786::1709938216::1796370440::1::::<><><>0<>0<>df07486e99620ac256b00c988cfa7219<>res://.godot/imported/brackeys_slime_green.png-9583b060a3acb0f1c1301ccb01c467fa.ctex::
+brackeys_slime_purple.png::CompressedTexture2D::3585385021309900683::1709938640::1796370440::1::::<><><>0<>0<>df297da5bcebf09f8bf36cb0fbf39394<>res://.godot/imported/brackeys_slime_purple.png-9978d839b6898668f8882cfd7eb583ed.ctex::
+IDEA419_EnemyShape.png::CompressedTexture2D::3344398710383660932::1790757637::1796370441::1::::<><><>0<>0<>c17ca256185cec00fad7c21787fcc26a<>res://.godot/imported/IDEA419_EnemyShape.png-ed24ff306baf8cab62066396fec45bcc.ctex::
+kenney_spritesheet_enemies.png::CompressedTexture2D::222402588707033544::1452128916::1796370440::1::::<><><>0<>0<>ec84db1b32d6308aade54b5617685c9d<>res://.godot/imported/kenney_spritesheet_enemies.png-a66e6b273972899fb74683129404fb28.ctex::
+::res://Mini-Project 2/assets/fonts/::1796367650
+BebasNeue-Regular.ttf::FontFile::2203498225093204026::1758066372::1796370440::1::::<><><>0<>0<>8c6820cf88ae5002c16614a3bda4180b<>res://.godot/imported/BebasNeue-Regular.ttf-009a8bb7df7c7023cbae0bb920876a5d.fontdata::
+BlackOpsOne-Regular.ttf::FontFile::31189695302086115::1757524128::1796370440::1::::<><><>0<>0<>77b1dd7dc862db7544b7073328cdb1bc<>res://.godot/imported/BlackOpsOne-Regular.ttf-d515496e4a20619bdb84b8d0b105892e.fontdata::
+Isometra-Regular.ttf::FontFile::956495595972621188::1790714442::1796370440::1::::<><><>0<>0<>09bf4b7890c2b7fe66c8a45ccdd76dbe<>res://.godot/imported/Isometra-Regular.ttf-e4ef610a41f7c7f06b6af3bb8e96adec.fontdata::
+PressStart2P-Regular.ttf::FontFile::7844580675295156792::1758066372::1796370440::1::::<><><>0<>0<>6212630fd6f56a9858b24cb14b467499<>res://.godot/imported/PressStart2P-Regular.ttf-1fa46ecc92fefb8fb3004a14e984be47.fontdata::
+RobotoCondensed-VariableFont_wght.ttf::FontFile::145660915975093689::1757609064::1796370440::1::::<><><>0<>0<>da2467868e0218a919d186bbc2acf854<>res://.godot/imported/RobotoCondensed-VariableFont_wght.ttf-9792a699c5555ab00bf589a3b4be5c7e.fontdata::
+::res://Mini-Project 2/assets/lighting/::1796367650
+blue_door.png::CompressedTexture2D::6614373537104599567::1794804777::1796370440::1::::<><><>0<>0<>e92d86c912bddf299a887495ef69a7be<>res://.godot/imported/blue_door.png-f264062bedd30e3be777965702f229eb.ctex::
+blue_door_n.png::CompressedTexture2D::3214252367684760882::1794804777::1796370440::1::::<><><>0<>0<>0c55282ed10c1ccf85fa5034f64c2118<>res://.godot/imported/blue_door_n.png-80b95f063a127e15fb2607c23cd1d7e6.ctex::
+blue_door_s.png::CompressedTexture2D::874287753994234362::1794805201::1796370440::1::::<><><>0<>0<>fb65d8284f85cb7640aca6cfaefce770<>res://.godot/imported/blue_door_s.png-32b2167dc2bee628ec742da1851c4d78.ctex::
+neutral_point_light.jpg::CompressedTexture2D::7145286506190282004::1794795241::1796370440::1::::<><><>0<>0<>4cedd8f741bfdd46167406eee8ca9092<>res://.godot/imported/neutral_point_light.jpg-37d8e7940e712a557003e1a81ec35f2a.ctex::
+::res://Mini-Project 2/assets/misc/::1796367650
+brackeys_coin.png::CompressedTexture2D::4391347615342850974::1709937110::1796370440::1::::<><><>0<>0<>da0d13ec9511307fb30427b7bb587a67<>res://.godot/imported/brackeys_coin.png-b58b45fb23b7fb400a0cdf7a4ca2ccc0.ctex::
+brackeys_fruit.png::CompressedTexture2D::5049586807599384850::1709942522::1796370440::1::::<><><>0<>0<>7823af5239294e6be7bd7583b239d13c<>res://.godot/imported/brackeys_fruit.png-f3566f6ce62b387a1a9a51eb8b6d4541.ctex::
+IDEA419_CoinShape.png::CompressedTexture2D::8638041380210698788::1790759064::1796370440::1::::<><><>0<>0<>1d0214547605b7f58bf088a4ccdc3621<>res://.godot/imported/IDEA419_CoinShape.png-8b670a4225041d4f51a895f407d7a83a.ctex::
+::res://Mini-Project 2/assets/player/::1796367650
+brackeys_knight.png::CompressedTexture2D::8328100351120066606::1709940620::1796370440::1::::<><><>0<>0<>1430261a5ec5c47d88943a8fa47a0da4<>res://.godot/imported/brackeys_knight.png-6eed86bc5eebbeafc127f12e8aaeefe2.ctex::
+IDEA419_PlayerShape.png::CompressedTexture2D::2629385710269122159::1790817801::1796370442::1::::<><><>0<>0<>945277c6a90f5bcbc2a6bcee674e84b7<>res://.godot/imported/IDEA419_PlayerShape.png-85cab6b9447154342d6ab60efb568962.ctex::
+kenney_spritesheet_players.png::CompressedTexture2D::8117439275604017824::1452128964::1796370442::1::::<><><>0<>0<>9fcf70f8da0c369bdc5e9de62ae0936c<>res://.godot/imported/kenney_spritesheet_players.png-e2988302131d715825cd31676c8ecac4.ctex::
+::res://Mini-Project 2/assets/world/::1796367651
+brackeys_platforms.png::CompressedTexture2D::7268342041320080122::1709942618::1796370441::1::::<><><>0<>0<>33443f7b232cb7b774bf63370e4417c5<>res://.godot/imported/brackeys_platforms.png-a81f35b3331325afd7e49c9c0b399e2a.ctex::
+brackeys_world_tileset.png::CompressedTexture2D::3327452218783878449::1709943136::1796370441::1::::<><><>0<>0<>f4a4fc366b14de4c736f4663c66d6c51<>res://.godot/imported/brackeys_world_tileset.png-3cb3e9d0ad8924a371f0cbc47a775e10.ctex::
+IDEA419_World.png::CompressedTexture2D::6656543809274919879::1790757148::1796370441::1::::<><><>0<>0<>e6b68a997f383ca39d56e40d7c7d8a70<>res://.godot/imported/IDEA419_World.png-97a14affedf917199a6768e969a6ffd9.ctex::
+kenney_tilesheet_complete.png::CompressedTexture2D::2765728504323448269::1452122392::1796370442::1::::<><><>0<>0<>cee2d59e0293552e4b1a090a886b5600<>res://.godot/imported/kenney_tilesheet_complete.png-b7ca13b1a1f4767f1d63eaac6d77b7f6.ctex::
+::res://Mini-Project 2/scenes/::1796369016
+enemy.tscn::PackedScene::3869505931228953608::1796367942::0::1::::<><><>0<>0<><>::uid://bibfk2dw1kryh::::res://Mini-Project 2/scripts/enemy.gd<>uid://bnwb01n3dredw::::res://Mini-Project 2/assets/enemy/IDEA419_EnemyShape.png<>uid://dnylk1306o21d::::res://Mini-Project 2/scenes/kill_zone.tscn
+kill_zone.tscn::PackedScene::8121949239370160611::1791249392::0::1::::<><><>0<>0<><>::uid://cxl4xifipsmsn::::res://scripts/kill_zone.gd
+platform.tscn::PackedScene::6944958604503522262::1796369016::0::1::::<><><>0<>0<><>::uid://c13qklovsoyjf::::res://Mini-Project 2/assets/world/IDEA419_World.png
+platform_rotate.tscn::PackedScene::4841507955083597185::1796368002::0::1::::<><><>0<>0<><>::uid://c13qklovsoyjf::::res://Mini-Project 2/assets/world/IDEA419_World.png
+player.tscn::PackedScene::2057080911589238687::1791307364::0::1::::<><><>0<>0<><>::uid://bdpxul4b3g3bn::::res://assets/player/IDEA419_PlayerShape.png<>uid://djxh3kq35nf41::::res://scripts/player.gd
+world.tscn::PackedScene::8764733724449721915::1796367949::0::1::::<><><>0<>0<><>::uid://4kp27kwr6hjj::::res://Mini-Project 2/scenes/player.tscn<>uid://1y304eh42uc4::::res://Mini-Project 2/scripts/world.gd<>uid://c13qklovsoyjf::::res://Mini-Project 2/assets/world/IDEA419_World.png<>uid://c82h3bqvmhqq3::::res://Mini-Project 2/assets/lighting/neutral_point_light.jpg<>uid://6nnj8w1ravaw::::res://Mini-Project 2/assets/fonts/BebasNeue-Regular.ttf<>uid://c57gpokesnji1::::res://Mini-Project 2/scenes/platform.tscn<>uid://bl2ajcr0sf4py::::res://Mini-Project 2/assets/lighting/blue_door_n.png<>uid://mprnkwnoo7pm::::res://Mini-Project 2/assets/lighting/blue_door_s.png<>uid://ca8i6tslhyq22::::res://Mini-Project 2/scenes/platform_rotate.tscn<>uid://dnylk1306o21d::::res://Mini-Project 2/scenes/kill_zone.tscn<>uid://bveogyep3fge7::::res://Mini-Project 2/scenes/enemy.tscn<>uid://c1ib1bim11fpn::::res://Mini-Project 2/assets/lighting/blue_door.png<>uid://cs0h0grku7ggs::::res://Mini-Project 3/assets/hud/popup_button_normal.png<>uid://bk7y6ufcakuyy::::res://Mini-Project 3/assets/hud/popup_button_pressed.png<>uid://dpuvin6nyxh3w::::res://Mini-Project 3/assets/hud/popup_button_hover.png
+::res://Mini-Project 2/scripts/::1796367860
+enemy.gd::GDScript::2950318677253905899::1793908190::0::1::::<>CharacterBody2D<><>0<>0<><>::
+kill_zone.gd::GDScript::6411695220700718177::1793908190::0::1::::<>Area2D<><>0<>0<><>::
+player.gd::GDScript::7838917904606843600::1796367860::0::1::::<>CharacterBody2D<><>0<>0<><>::
+world.gd::GDScript::1876201251045617977::1796367858::0::1::::<>Node2D<><>0<>0<><>::
+::res://Mini-Project 3/::1796368426
+default_bus_layout.tres::AudioBusLayout::3512232958149234686::1793907468::0::1::::<><><>0<>0<><>::
+::res://Mini-Project 3/assets/::1795073620
+::res://Mini-Project 3/assets/audio/::1795073620
+::res://Mini-Project 3/assets/audio/bgm/::1796370439
+Grand Dark Waltz Allegro by Kevin Macleod.mp3::AudioStreamMP3::909342697328294870::1795073620::1796370439::1::::<><><>0<>0<>8689a17222ec9a9cf406b71832350854<>res://.godot/imported/Grand Dark Waltz Allegro by Kevin Macleod.mp3-a930ed65546254669a69fc9c74a8c5e9.mp3str::
+The Britons by Kevin Macleod.mp3::AudioStreamMP3::5696730760047871167::1795073620::1796370439::1::::<><><>0<>0<>a74db8e7cbba2ed01767d85baa40c1b7<>res://.godot/imported/The Britons by Kevin Macleod.mp3-241fd9de9682656c8fe09525f4cfaf88.mp3str::
+::res://Mini-Project 3/assets/audio/sfx/::1796370440
+inserting_key_4 by Dragon20C.ogg::AudioStreamOggVorbis::8221473544212287854::1795073620::1796370440::1::::<><><>0<>0<>f4a1966d47ca3f3e16725714601cb480<>res://.godot/imported/inserting_key_4 by Dragon20C.ogg-ac2cb1b7e8d6496ae45f595483ff86fe.oggvorbisstr::
+Pop11 by lbrady240.wav::AudioStreamWAV::308741079049109680::1795073620::1796370440::1::::<><><>0<>0<>716a2101d8deac077efef766415a95a1<>res://.godot/imported/Pop11 by lbrady240.wav-7ebee09f6dee2f84c1470850df4eb1a9.sample::
+::res://Mini-Project 3/assets/bgs/::1796368257
+bg_back.png::CompressedTexture2D::2483711675355734288::1791840505::1796370442::1::::<><><>0<>0<>73bbddb52937c5e58e7e30f68daab72e<>res://.godot/imported/bg_back.png-4703db28a53191eb92ac7a2cd8933ded.ctex::
+bg_front.png::CompressedTexture2D::1686352404689582390::1791840013::1796370442::1::::<><><>0<>0<>1de2ce44de256a396cc813dc8e0e4137<>res://.godot/imported/bg_front.png-04a4d0485ab6690864dc01450b6816a5.ctex::
+bg_left.png::CompressedTexture2D::9005991739707980793::1791840783::1796370441::1::::<><><>0<>0<>18f58f81c53926adb6cb74f10e804f4b<>res://.godot/imported/bg_left.png-0c24bf48ef4629c3e0218c593fc81ed5.ctex::
+bg_right.png::CompressedTexture2D::447406074577189072::1791840488::1796370441::1::::<><><>0<>0<>84ab150094839859bcad52bb027efbee<>res://.godot/imported/bg_right.png-7dfc144f33b049f8ab93a77ad7913c00.ctex::
+::res://Mini-Project 3/assets/hud/::1796368257
+hud.png::CompressedTexture2D::4415947502420277033::1791817664::1796370441::1::::<><><>0<>0<>7a052f6b19c9bdb855f589cc7567f23a<>res://.godot/imported/hud.png-d5788126319312f1ca5f5d52b3cb026e.ctex::
+player_container.png::CompressedTexture2D::16704196634285609::1791817664::1796370441::1::::<><><>0<>0<>15b4eb714a13f4c473cfb03c2fa4416e<>res://.godot/imported/player_container.png-e742fb6ea6cf0865756fbe0203ace9da.ctex::
+player_sheet.png::CompressedTexture2D::8976779845588821501::1791817931::1796370441::1::::<><><>0<>0<>a8769f0d057f94f26bc43b5d0d2cc55b<>res://.godot/imported/player_sheet.png-2cc8476ecbade7292ab239ce256b95e9.ctex::
+popup_button_hover.png::CompressedTexture2D::8254672335246453762::1791902379::1796370441::1::::<><><>0<>0<>ecd0803649ab8ce66c45710597d695e8<>res://.godot/imported/popup_button_hover.png-af2740aef22b5566a2b77e55d1f30d00.ctex::
+popup_button_normal.png::CompressedTexture2D::6088320002403388854::1791902379::1796370441::1::::<><><>0<>0<>56aa07d24abf03ca732cd65b3c92c3a4<>res://.godot/imported/popup_button_normal.png-fcf62cf3768c079ac01165a5eae1253a.ctex::
+popup_button_pressed.png::CompressedTexture2D::3155882833923097448::1791902379::1796370441::1::::<><><>0<>0<>4f3dfd83b9744a926d25a2acdaaa31ab<>res://.godot/imported/popup_button_pressed.png-c9ffdcd41a52a09a842d39bd800488cb.ctex::
+popup_frame.png::CompressedTexture2D::1693695299886211057::1792096552::1796370441::1::::<><><>0<>0<>8434083a1fc540223ca5877269098b92<>res://.godot/imported/popup_frame.png-06f01534e5c4e049823d350399de5fd3.ctex::
+::res://Mini-Project 3/assets/items/::1796368257
+flower_blue.png::CompressedTexture2D::4634066586346445867::1791902324::1796370441::1::::<><><>0<>0<>50ce846c9b376fbc0a617e470756f011<>res://.godot/imported/flower_blue.png-9d10b7f5cf18288860ac1da263a74e2e.ctex::
+flower_green.png::CompressedTexture2D::2714230014728420999::1791902324::1796370440::1::::<><><>0<>0<>37cda77d2fab8858723cb161127dcf68<>res://.godot/imported/flower_green.png-7f19e8f145ff59c0c0efc91c5e201322.ctex::
+flower_orange.png::CompressedTexture2D::8618573487103822015::1791902324::1796370440::1::::<><><>0<>0<>119952b86bd250e99f83d081b77afcf2<>res://.godot/imported/flower_orange.png-af260c2a31afabcd3bf4c789e86fb1ac.ctex::
+flower_purple.png::CompressedTexture2D::8458842673059017696::1791902324::1796370440::1::::<><><>0<>0<>9cf683c11a64c7e407dc27e19733d924<>res://.godot/imported/flower_purple.png-bf2c5885a2497441cfe6f5d5319abc54.ctex::
+key_blue.png::CompressedTexture2D::4085582577623049424::1791848097::1796370440::1::::<><><>0<>0<>ffbf91227ee8e52abd1fadc24b5a5f96<>res://.godot/imported/key_blue.png-87198f73486419533a6e725be44869e0.ctex::
+key_green.png::CompressedTexture2D::5826087312090960789::1791846762::1796370440::1::::<><><>0<>0<>616afd7b0205b6fb0bcd60c266ed5153<>res://.godot/imported/key_green.png-feaa469ae2f8f8d9d10a2a86db9aaedb.ctex::
+key_red.png::CompressedTexture2D::988374637758925076::1791847113::1796370440::1::::<><><>0<>0<>86b749ed5957fbfd6150a93c758c2db4<>res://.godot/imported/key_red.png-c62fc739df8d20ce15c3fc931d09c929.ctex::
+key_yellow.png::CompressedTexture2D::809807571455868756::1791847342::1796370440::1::::<><><>0<>0<>ee0dc516d8b57ce4aeb17a6f5c55417f<>res://.godot/imported/key_yellow.png-858387134c1491a8cfbb28e8b30c3d70.ctex::
+lamp_tug.png::CompressedTexture2D::4126535808116016530::1791902324::1796370440::1::::<><><>0<>0<>4a53080936810cf1c4a7637ce3773225<>res://.godot/imported/lamp_tug.png-01687ef9cdbd25bd1e1060f5bb445b31.ctex::
+::res://Mini-Project 3/assets/misc/::1796368257
+CustomCrosshair.png::CompressedTexture2D::3263857703671119931::1792076814::1796370440::1::::<><><>0<>0<>8bebaedf71755aa47262a410e7e792b3<>res://.godot/imported/CustomCrosshair.png-915e25764cadb7ad0e75335b6a299ab2.ctex::
+CustomCursor.png::CompressedTexture2D::3059160609914439282::1792076815::1796370440::1::::<><><>0<>0<>7c809e1451f9179454cf76eff17c8664<>res://.godot/imported/CustomCursor.png-7b5b6b8eb248145ecbf1e52b54cae09a.ctex::
+escape_room_logo.png::CompressedTexture2D::8502361630086350385::1791817664::1796370440::1::::<><><>0<>0<>80079aca5c1b4029dc244244b7d9400b<>res://.godot/imported/escape_room_logo.png-6a89e0f1f3f0d2194e51b0b3664cf7f5.ctex::
+escape_room_logo_de.png::CompressedTexture2D::7223768757536228224::1795063620::1796370440::1::::<><><>0<>0<>9c20667b54115e3de9f946769babd213<>res://.godot/imported/escape_room_logo_de.png-6372474eeccf9290298648c70d3d1a6f.ctex::
+escape_room_logo_vt.png::CompressedTexture2D::7563893726779998280::1795063620::1796370440::1::::<><><>0<>0<>2d5dd84e4e270850fe1246f7744b9fc7<>res://.godot/imported/escape_room_logo_vt.png-3002badd670bb8cfdb2e781f34a103af.ctex::
+::res://Mini-Project 3/assets/navigation/::1796368256
+arrow_hover.png::CompressedTexture2D::7360386009466838883::1791838229::1796370440::1::::<><><>0<>0<>795409fd850f96f269b58fc592a344d2<>res://.godot/imported/arrow_hover.png-78c2650ef380b23643d4476fea455f99.ctex::
+arrow_normal.png::CompressedTexture2D::1327324589326199823::1791837545::1796370440::1::::<><><>0<>0<>4c87b14086d12c87025ebf6d9d275cec<>res://.godot/imported/arrow_normal.png-09d615c68635b3e1d847f6f055d93d1e.ctex::
+arrow_pressed.png::CompressedTexture2D::7691843575496441849::1791838326::1796370440::1::::<><><>0<>0<>e8447751c215c7c9b1e9530ce705ff80<>res://.godot/imported/arrow_pressed.png-37309506085d89ca52396d8c45f2c6bf.ctex::
+::res://Mini-Project 3/assets/props/::1796368256
+blue_door.png::CompressedTexture2D::5823245601440651393::1791835823::1796370440::1::::<><><>0<>0<>942120805dd070400b028e3e914f5076<>res://.godot/imported/blue_door.png-4e71279d0513d429fccfee2e01ab6eef.ctex::
+knob_blue.png::CompressedTexture2D::5045767050386098466::1791868739::1796370440::1::::<><><>0<>0<>8a25813a41e2f81167946d977b0144e2<>res://.godot/imported/knob_blue.png-231e3c02f4639f2a33d56adc3f33b2d8.ctex::
+knob_green.png::CompressedTexture2D::6441252742781684562::1791902355::1796370440::1::::<><><>0<>0<>876992aad390bf4ff7d36cf55be8e85f<>res://.godot/imported/knob_green.png-65e18a5438f8881c0f2af80b3c580b4e.ctex::
+knob_red.png::CompressedTexture2D::1876189013392088371::1791902355::1796370440::1::::<><><>0<>0<>b567c2328154d50da9278200cc1e5f41<>res://.godot/imported/knob_red.png-ca20d2d2dc4cb3a1f29db582b9986ec4.ctex::
+lampshade_off.png::CompressedTexture2D::6655370543041455052::1791902372::1796370440::1::::<><><>0<>0<>ca1e6323cc2f969c9102475695c03d4a<>res://.godot/imported/lampshade_off.png-c08fa2f5a586810716551c9ec9a54433.ctex::
+lampshade_on.png::CompressedTexture2D::2320614682268731739::1791902372::1796370440::1::::<><><>0<>0<>80345482bfccde615bb137bf66ef84d5<>res://.godot/imported/lampshade_on.png-6f06a89d4fe4831ba711d42406974af6.ctex::
+lampstand.png::CompressedTexture2D::2517765131656332613::1791902372::1796370440::1::::<><><>0<>0<>912ba913ea32deb79b8c88e8a770f462<>res://.godot/imported/lampstand.png-3ea53cf1adad9f853029a4dadd99b3e2.ctex::
+portrait_back.png::CompressedTexture2D::5809414839946076210::1791902372::1796370440::1::::<><><>0<>0<>33d0cef78d0d736a06931c7f3a3394f4<>res://.godot/imported/portrait_back.png-f9515e2bf441913627de34d3c1667ef8.ctex::
+portrait_left.png::CompressedTexture2D::6519442649043726896::1791902372::1796370440::1::::<><><>0<>0<>0e0e4d0d5bab8394bf0309061553ddd2<>res://.godot/imported/portrait_left.png-ea4a5284a6921ee06e927cc36e557e2d.ctex::
+portrait_right.png::CompressedTexture2D::7100195568441754900::1791902372::1796370440::1::::<><><>0<>0<>4c9094e876d95fc18f543fd380f59c15<>res://.godot/imported/portrait_right.png-e3460a6f394a354d07c340b5be693e59.ctex::
+safe_closed.png::CompressedTexture2D::7735443482537961590::1791904565::1796370440::1::::<><><>0<>0<>3eab11d32ad3cffe6be52f46b6b488f1<>res://.godot/imported/safe_closed.png-24b06c8bf7b39a18f421af4885da7921.ctex::
+safe_opened.png::CompressedTexture2D::7562647148361585684::1791904592::1796370440::1::::<><><>0<>0<>7106ad3bf5c0ae498fa48999904be9d4<>res://.godot/imported/safe_opened.png-9bb30a7c274dc66ce72817464824ed81.ctex::
+table.png::CompressedTexture2D::7187496597821064059::1791902372::1796370440::1::::<><><>0<>0<>868c2a75bfae59e74dda6bf833636a18<>res://.godot/imported/table.png-f0c7c6704d023d8cb4d67d0ad05513b7.ctex::
+window_left.png::CompressedTexture2D::338701864289722587::1791902372::1796370440::1::::<><><>0<>0<>23682eab46f366651788aaeeb41065c8<>res://.godot/imported/window_left.png-d63aac79c82055e8ec569df83fda2b23.ctex::
+window_lock.png::CompressedTexture2D::4359116743554333916::1791902372::1796370440::1::::<><><>0<>0<>a4a257a23100164553471f1a209c172b<>res://.godot/imported/window_lock.png-65911252281c59ca839e429f613c7329.ctex::
+window_right.png::CompressedTexture2D::3105777311842234749::1791902372::1796370440::1::::<><><>0<>0<>5ea960599e89db76dc54b42b64e800a2<>res://.godot/imported/window_right.png-ae79a4576552a50dd6afac8b994f01b1.ctex::
+::res://Mini-Project 3/fonts/::1796368256
+BebasNeue-Regular.ttf::FontFile::2203498225093204026::1791784255::1796370440::1::::<><><>0<>0<>7c4efb7ddcb753b7de26037e8a7aad5b<>res://.godot/imported/BebasNeue-Regular.ttf-40f9279b3069d65097cc142f17d4f139.fontdata::
+BlackOpsOne-Regular.ttf::FontFile::31189695302086115::1791784255::1796370440::1::::<><><>0<>0<>3deaca3a0727d4f31f39620e4054719a<>res://.godot/imported/BlackOpsOne-Regular.ttf-3998e1ce9459395573924e2c00070e06.fontdata::
+Isometra-Regular.ttf::FontFile::956495595972621188::1791784255::1796370440::1::::<><><>0<>0<>363125f2dc809a0e135b83a2c98c7304<>res://.godot/imported/Isometra-Regular.ttf-0647a60fb76df370bb0c8d804899a399.fontdata::
+PressStart2P-Regular.ttf::FontFile::7844580675295156792::1791784255::1796370440::1::::<><><>0<>0<>30e951764fddf29a6e8fecbf0bd37273<>res://.godot/imported/PressStart2P-Regular.ttf-ec743496e21104b08f333ccb63fc588e.fontdata::
+RobotoCondensed-VariableFont_wght.ttf::FontFile::145660915975093689::1791784255::1796370440::1::::<><><>0<>0<>3a5cd31494772933075a356b6061f9eb<>res://.godot/imported/RobotoCondensed-VariableFont_wght.ttf-7466a8a7540833d4681f1450b7a56355.fontdata::
+::res://Mini-Project 3/localization/::1796368256
+miniproject3translation.csv::Translation::6258284293624495363::1795053256::1796370440::1::::<><><>0<>0<>ba754adeb4ede3d8268c2d06aad70a9b<>res://Mini-Project 3/localization/miniproject3translation.en.translation<*>res://Mini-Project 3/localization/miniproject3translation.vi.translation<*>res://Mini-Project 3/localization/miniproject3translation.de.translation::
+miniproject3translation.de.translation::OptimizedTranslation::7461770036395400045::1796370440::0::1::::<><><>0<>0<><>::
+miniproject3translation.en.translation::OptimizedTranslation::3537306670688784366::1796370440::0::1::::<><><>0<>0<><>::
+miniproject3translation.vi.translation::OptimizedTranslation::5414498541583326346::1796370440::0::1::::<><><>0<>0<><>::
+::res://Mini-Project 3/scenes/::1796368907
+audio_manager.tscn::PackedScene::9132888588236473104::1796368907::0::1::::<><><>0<>0<><>::uid://dr5i6y2sn0hgm::::res://Mini-Project 3/scripts/audio_manager.gd<>uid://m7q0ha0icbqc::::res://Mini-Project 3/assets/audio/bgm/Grand Dark Waltz Allegro by Kevin Macleod.mp3<>uid://cnfsk80t0tjcp::::res://Mini-Project 3/assets/audio/bgm/The Britons by Kevin Macleod.mp3<>uid://ens6kb6t4r6w::::res://Mini-Project 3/assets/audio/sfx/Pop11 by lbrady240.wav<>uid://dpesp6eia87ok::::res://Mini-Project 3/assets/audio/sfx/inserting_key_4 by Dragon20C.ogg
+comment.tscn::PackedScene::6578836889892012492::1792637205::0::1::::<><><>0<>0<><>::uid://cctaqgpdjupt::::res://fonts/RobotoCondensed-VariableFont_wght.ttf<>uid://doib388q5avbm::::res://scripts/comment.gd
+gameplay_back_view.tscn::PackedScene::3616257615855932335::1793693246::0::1::::<><><>0<>0<><>::uid://btjc8ukt8m5db::::res://scripts/gameplay_back_view.gd<>uid://gmyyh4h4o4ho::::res://assets/bgs/bg_right.png<>uid://cy5cjdyu3uhye::::res://assets/props/portrait_left.png<>uid://co1ehi8hhsiow::::res://assets/props/portrait_back.png<>uid://c8nxbwodl6anx::::res://scenes/item.tscn<>uid://cpag2oxtqexdt::::res://assets/items/key_green.png<>uid://dihdvhlq60c43::::res://assets/props/safe_closed.png<>uid://df0nxt26jyh5m::::res://assets/props/safe_opened.png<>uid://1y3taeogvav8::::res://assets/props/knob_red.png<>uid://c8fngikum5t2c::::res://assets/props/portrait_right.png<>uid://byhc7ib11pb6w::::res://assets/items/key_blue.png<>uid://flpsrr75503v::::res://scenes/nav_arrow_left.tscn<>uid://bkwixflff4hq7::::res://scenes/nav_arrow_right.tscn<>uid://dx36m0igbvvd8::::res://scenes/hud.tscn<>uid://c0y3qnwdx88sm::::res://scenes/comment.tscn
+gameplay_front_view.tscn::PackedScene::5205867094178049603::1795056389::0::1::::<><><>0<>0<><>::uid://ya48iisso7v3::::res://assets/bgs/bg_front.png<>uid://bub2yi8ggh66f::::res://scripts/gameplay_front_view.gd<>uid://co73ae61xf2dx::::res://assets/props/blue_door.png<>uid://cd5hbtk4islu5::::res://assets/props/knob_blue.png<>uid://flpsrr75503v::::res://scenes/nav_arrow_left.tscn<>uid://bkwixflff4hq7::::res://scenes/nav_arrow_right.tscn<>uid://dx36m0igbvvd8::::res://scenes/hud.tscn<>uid://c0y3qnwdx88sm::::res://scenes/comment.tscn<>uid://c8sqs637t7lq6::::res://scenes/popup.tscn<>uid://cctaqgpdjupt::::res://fonts/RobotoCondensed-VariableFont_wght.ttf
+gameplay_left_view.tscn::PackedScene::5775471785608502299::1792637001::0::1::::<><><>0<>0<><>::uid://bvqb783e3eduj::::res://scripts/gameplay_left_view.gd<>uid://d1ktmrug8bvj2::::res://assets/bgs/bg_left.png<>uid://danxav2i6jqyt::::res://assets/props/table.png<>uid://bb4vhu16ixv0h::::res://assets/props/lampstand.png<>uid://by16pa2coyhcs::::res://assets/items/lamp_tug.png<>uid://c8nxbwodl6anx::::res://scenes/item.tscn<>uid://oc1necwckfge::::res://assets/items/key_red.png<>uid://c1258lo4rmj53::::res://assets/props/lampshade_off.png<>uid://8cegjuia8yox::::res://assets/props/lampshade_on.png<>uid://flpsrr75503v::::res://scenes/nav_arrow_left.tscn<>uid://bkwixflff4hq7::::res://scenes/nav_arrow_right.tscn<>uid://dx36m0igbvvd8::::res://scenes/hud.tscn<>uid://c0y3qnwdx88sm::::res://scenes/comment.tscn
+gameplay_right_view.tscn::PackedScene::5947558580138941926::1796368834::0::1::::<><><>0<>0<><>::uid://bbnemr5kvkdmm::::res://Mini-Project 3/assets/bgs/bg_back.png<>uid://didkqt3uvfmqe::::res://Mini-Project 3/scripts/gameplay_right_view.gd<>uid://e3cmt8efxbtj::::res://Mini-Project 3/assets/props/window_left.png<>uid://c8nxbwodl6anx::::res://Mini-Project 3/scenes/item.tscn<>uid://dsrr5x3pguwx1::::res://Mini-Project 3/assets/items/flower_purple.png<>uid://du15v77aq0i7x::::res://Mini-Project 3/assets/items/flower_orange.png<>uid://bkipx0spj6ksj::::res://Mini-Project 3/assets/props/window_right.png<>uid://b7a1nt8d801j0::::res://Mini-Project 3/assets/items/flower_blue.png<>uid://bew18bngdqx80::::res://Mini-Project 3/assets/items/flower_green.png<>uid://by16pa2coyhcs::::res://Mini-Project 3/assets/items/lamp_tug.png<>uid://b3duasmujdhma::::res://Mini-Project 3/assets/props/window_lock.png<>uid://cx1gqyjv3w7d3::::res://Mini-Project 3/assets/props/knob_green.png<>uid://flpsrr75503v::::res://Mini-Project 3/scenes/nav_arrow_left.tscn<>uid://bkwixflff4hq7::::res://Mini-Project 3/scenes/nav_arrow_right.tscn<>uid://dx36m0igbvvd8::::res://Mini-Project 3/scenes/hud.tscn<>uid://c0y3qnwdx88sm::::res://Mini-Project 3/scenes/comment.tscn
+hud.tscn::PackedScene::8833313013887328467::1795069715::0::1::::<><><>0<>0<><>::uid://b36eal1ncgm5n::::res://assets/hud/hud.png<>uid://hecxq2ef3lpk::::res://scripts/hud.gd<>uid://6nnj8w1ravaw::::res://fonts/BebasNeue-Regular.ttf<>uid://idd6yu0nemj::::res://assets/hud/player_container.png<>uid://da5spqfx1yh7a::::res://scripts/inventory.gd<>uid://8nf45dhbgvh::::res://scenes/player.tscn
+item.tscn::PackedScene::7117309572164771289::1792637409::0::1::::<><><>0<>0<><>::uid://u6u0dsdmgp6e::::res://scripts/item.gd
+menu.tscn::PackedScene::5086846657304880391::1796368836::0::1::::<><><>0<>0<><>::uid://bv4dnj17oib23::::res://Mini-Project 3/scripts/menu.gd<>uid://becf152d37dkl::::res://Mini-Project 3/themes/moderna.tres<>uid://ya48iisso7v3::::res://Mini-Project 3/assets/bgs/bg_front.png<>uid://dteuwh3n3w8mf::::res://Mini-Project 3/assets/misc/escape_room_logo.png<>uid://c8sqs637t7lq6::::res://Mini-Project 3/scenes/popup.tscn<>uid://cctaqgpdjupt::::res://Mini-Project 3/fonts/RobotoCondensed-VariableFont_wght.ttf
+nav_arrow_left.tscn::PackedScene::374596193320464705::1791939981::0::1::::<><><>0<>0<><>::uid://s573vonkifwp::::res://assets/navigation/arrow_normal.png<>uid://dht8smecqnkub::::res://assets/navigation/arrow_pressed.png<>uid://dc4oqno1w0kj8::::res://assets/navigation/arrow_hover.png
+nav_arrow_right.tscn::PackedScene::3134252519709290868::1791939980::0::1::::<><><>0<>0<><>::uid://s573vonkifwp::::res://assets/navigation/arrow_normal.png<>uid://dht8smecqnkub::::res://assets/navigation/arrow_pressed.png<>uid://dc4oqno1w0kj8::::res://assets/navigation/arrow_hover.png
+player.tscn::PackedScene::68924285426455361::1791902058::0::1::::<><><>0<>0<><>::uid://d05oit6s2leoj::::res://assets/hud/player_sheet.png
+popup.tscn::PackedScene::7127237296147871387::1795056008::0::1::::<><><>0<>0<><>::uid://c5tmi7lfaagkf::::res://scripts/popup.gd<>uid://yeo6c0im2sj6::::res://assets/hud/popup_frame.png<>uid://cs0h0grku7ggs::::res://assets/hud/popup_button_normal.png<>uid://bk7y6ufcakuyy::::res://assets/hud/popup_button_pressed.png<>uid://dpuvin6nyxh3w::::res://assets/hud/popup_button_hover.png
+::res://Mini-Project 3/scripts/::1796368693
+audio_manager.gd::GDScript::8414946124207154060::1795073677::0::1::::<>Node<><>0<>0<><>::
+comment.gd::GDScript::8158533388282519970::1792637205::0::1::::<>ColorRect<><>0<>0<><>::
+gameplay_back_view.gd::GDScript::3738769544609574447::1796368647::0::1::::<>Control<><>0<>0<><>::
+gameplay_front_view.gd::GDScript::3793944623512510007::1796368647::0::1::::<>Control<><>0<>0<><>::
+gameplay_left_view.gd::GDScript::3893536083298859549::1796368647::0::1::::<>Control<><>0<>0<><>::
+gameplay_right_view.gd::GDScript::7727602718211043404::1796368647::0::1::::<>Control<><>0<>0<><>::
+hud.gd::GDScript::499742806000669988::1796368647::0::1::::<>TextureRect<><>0<>0<><>::
+inventory.gd::GDScript::7222313925657802588::1796368647::0::1::::<>HBoxContainer<><>0<>0<><>::
+item.gd::GDScript::1469031753368578862::1796368647::0::1::::<>TextureButton<><>0<>0<><>::
+menu.gd::GDScript::3920459235606602582::1796368693::0::1::::<>Control<><>0<>0<><>::
+popup.gd::GDScript::6918474442085983697::1796368647::0::1::::<>Control<><>0<>0<><>::
+::res://Mini-Project 3/scripts/global/::1795073467
+global_bus.gd::GDScript::7958198741515046333::1792637678::0::1::::<>Node<><>0<>0<><>::
+global_stats.gd::GDScript::8103994068151276099::1795073467::0::1::::<>Node<><>0<>0<><>::
+::res://Mini-Project 3/themes/::1796368693
+moderna.tres::Theme::2671656446943918539::1796368693::0::1::::<><><>0<>0<><>::uid://6nnj8w1ravaw::::res://Mini-Project 3/fonts/BebasNeue-Regular.ttf
