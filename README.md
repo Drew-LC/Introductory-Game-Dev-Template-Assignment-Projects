@@ -1,4 +1,4 @@
-# Mini-Project Base Games Assignments: Intro To Video Game Development & Design
+# Intro To Video Game Development & Design: Template Assignment Projects
 
 Three template mini-projects used for in-class demonstrations to get the students of Intro To Video Game Development & Design to be more familiar with Godot and to be able to expand these mini-projects with their own unique changes.
 
